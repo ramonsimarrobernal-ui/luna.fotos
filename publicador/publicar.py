@@ -141,5 +141,8 @@ def prueba_lectura():
 
 if __name__ == "__main__":
     if not TOKEN:
+        if not any(COLA.glob("*.json")):
+            print("Sin token y sin fichas en cola: nada que hacer.")
+            sys.exit(0)
         sys.exit("Falta el secreto META_TOKEN en el repositorio.")
     {"ciclo": ciclo, "prueba-lectura": prueba_lectura}[sys.argv[1] if len(sys.argv) > 1 else "ciclo"]()
