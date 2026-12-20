@@ -1,0 +1,66 @@
+{
+  "id": "PUB-20261220-03",
+  "titulo": "Abrigo camel en la calle, otoño",
+  "pieza": {
+    "tipo": "imagen",
+    "archivo": "05-produccion/publicar/pendientes/PUB-20261220-03-v2.jpg",
+    "urls": [
+      "https://raw.githubusercontent.com/ramonsimarrobernal-ui/luna.fotos/d4a05aefab2a913c370ebfc7123b0ee4d5141175/fotos/PUB-20261220-03-v2.jpg"
+    ],
+    "portada_ms": null,
+    "portada_url": "",
+    "alt": "Mujer de pelo castaño largo con abrigo camel cruzado caminando por una calle con árboles y hojas en el suelo.",
+    "archivo_repo": "fotos/PUB-20261220-03-v2.jpg"
+  },
+  "texto": "Abrigo camel y a la calle, que el frío no me para 🧥\n\nEl básico que no falla nunca.\n\n¿Eres más de abrigo o de plumas?",
+  "hashtags": [
+    "lunasimarro",
+    "abrigocamel",
+    "lookdeinvierno",
+    "streetstyle",
+    "modamujer"
+  ],
+  "musica": {
+    "modo": "ninguna",
+    "audio_id": "",
+    "nombre": "",
+    "volumen_musica": 100,
+    "volumen_video": 0,
+    "licencia": ""
+  },
+  "etiqueta_ia": true,
+  "colaboracion_pagada": false,
+  "compartir_en_feed": true,
+  "colaboradores": [],
+  "publicar_en": "2026-12-20T19:00:00+01:00",
+  "plataformas": {
+    "instagram": {
+      "activo": true
+    },
+    "facebook": {
+      "activo": false
+    },
+    "tiktok": {
+      "activo": false
+    },
+    "youtube_shorts": {
+      "activo": false
+    }
+  },
+  "notas_estrategia": {
+    "pilar": "fotos entre reels",
+    "experimento": "",
+    "motivo_hora": "Paseo de tarde del domingo.",
+    "motivo_hashtags": "1 propio + nicho de la escena",
+    "motivo_musica": "La API no permite música en fotos"
+  },
+  "origen": "Foto entera sin recortar, escalada a 1350 px de alto con bandas laterales difuminadas hasta 4:5",
+  "aprobacion": {
+    "por": "Ramón",
+    "en": "2026-12-20T11:28:58+01:00",
+    "referencia": "ramon (20-12-2026 11:28 Madrid), tras ver las 4 fotos con sus horas: «pero vale, vamos con estas cuatro» · Nueva versión sin recorte aprobada (20-12 12:45 Madrid): «SI CAMBIA TODAS LAS FOTOS PARA QU ENO SE RECORTEN NUNCA, Y SE VEAN TAL COMO LAS VEO»",
+    "sha256": "723c7f5dc1fca7b97488ff32777b83445b06986428b89aceeb64deb10bb04e20",
+    "texto_sha256": "665db663c104d2fa0fe690045416577f321a32809e41316a5d8aaecdd92bdbfa",
+    "nota": "Paso de la cola del PC a GitHub Actions (20-12 13:47 Madrid), autorizado por ramon: «si, porque asi no dependo de que este montado». Misma foto (idéntica píxel a píxel), mismo texto y hora."
+  }
+}

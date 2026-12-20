@@ -1,0 +1,66 @@
+{
+  "id": "PUB-20261220-02",
+  "titulo": "Café riendo en la cafetería",
+  "pieza": {
+    "tipo": "imagen",
+    "archivo": "05-produccion/publicar/pendientes/PUB-20261220-02-v2.jpg",
+    "urls": [
+      "https://raw.githubusercontent.com/ramonsimarrobernal-ui/luna.fotos/d4a05aefab2a913c370ebfc7123b0ee4d5141175/fotos/PUB-20261220-02-v2.jpg"
+    ],
+    "portada_ms": null,
+    "portada_url": "",
+    "alt": "Mujer de pelo castaño largo con jersey beige, riendo con una taza de café en una cafetería.",
+    "archivo_repo": "fotos/PUB-20261220-02-v2.jpg"
+  },
+  "texto": "El café de los domingos sabe distinto ☕\n\nSin reloj, sin prisas y con alguien que te haga reír.\n\n¿Con quién te tomarías este café?",
+  "hashtags": [
+    "lunasimarro",
+    "cafedomingo",
+    "cafeteria",
+    "momentosbonitos",
+    "sonrisa"
+  ],
+  "musica": {
+    "modo": "ninguna",
+    "audio_id": "",
+    "nombre": "",
+    "volumen_musica": 100,
+    "volumen_video": 0,
+    "licencia": ""
+  },
+  "etiqueta_ia": true,
+  "colaboracion_pagada": false,
+  "compartir_en_feed": true,
+  "colaboradores": [],
+  "publicar_en": "2026-12-20T16:00:00+01:00",
+  "plataformas": {
+    "instagram": {
+      "activo": true
+    },
+    "facebook": {
+      "activo": false
+    },
+    "tiktok": {
+      "activo": false
+    },
+    "youtube_shorts": {
+      "activo": false
+    }
+  },
+  "notas_estrategia": {
+    "pilar": "fotos entre reels",
+    "experimento": "",
+    "motivo_hora": "Sobremesa del domingo.",
+    "motivo_hashtags": "1 propio + nicho de la escena",
+    "motivo_musica": "La API no permite música en fotos"
+  },
+  "origen": "Foto entera sin recortar, escalada a 1350 px de alto con bandas laterales difuminadas hasta 4:5",
+  "aprobacion": {
+    "por": "Ramón",
+    "en": "2026-12-20T11:28:58+01:00",
+    "referencia": "ramon (20-12-2026 11:28 Madrid), tras ver las 4 fotos con sus horas: «pero vale, vamos con estas cuatro» · Nueva versión sin recorte aprobada (20-12 12:45 Madrid): «SI CAMBIA TODAS LAS FOTOS PARA QU ENO SE RECORTEN NUNCA, Y SE VEAN TAL COMO LAS VEO»",
+    "sha256": "11bab342f832c26afa978d065bd47d3cab0087474db649d333ea779b7aae34d6",
+    "texto_sha256": "d154e8c3980cd7b23267ed97076f92de52a5d700983a9fcf7f1e63111693bc1c",
+    "nota": "Paso de la cola del PC a GitHub Actions (20-12 13:47 Madrid), autorizado por ramon: «si, porque asi no dependo de que este montado». Misma foto (idéntica píxel a píxel), mismo texto y hora."
+  }
+}
