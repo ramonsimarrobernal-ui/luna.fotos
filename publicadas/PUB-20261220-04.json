@@ -62,5 +62,13 @@
     "sha256": "757d65f493e8f4531f245ec0c827898955c8cd1793865a37edb85de1c35bc78e",
     "texto_sha256": "cee274b2ddddc294ba619f345e2cfd30065ced7106fd4927c0a45727e1df02b9",
     "nota": "Paso de la cola del PC a GitHub Actions (20-12 13:47 Madrid), autorizado por ramon: «si, porque asi no dependo de que este montado». Misma foto (idéntica píxel a píxel), mismo texto y hora."
+  },
+  "resultado": {
+    "instagram": {
+      "media_id": "18029178125932198",
+      "enlace": "https://www.instagram.com/p/DhLxMEsjLue/",
+      "publicado_en": "2026-12-20T21:32:25+01:00",
+      "por": "GitHub Actions"
+    }
   }
 }
