@@ -1,0 +1,34 @@
+{
+  "id": "2026-12-25-comida-familiar-b",
+  "titulo": "2026-12-25-comida-familiar-b",
+  "pieza": {
+    "tipo": "imagen",
+    "archivo_repo": "fotos/2026-12-25-comida-familiar-b.jpg",
+    "urls": [
+      "https://raw.githubusercontent.com/ramonsimarrobernal-ui/luna.fotos/64892f4fc7f9086ff001deba542da58f3c7e5a1c/fotos/2026-12-25-comida-familiar-b.jpg"
+    ],
+    "alt": "Mujer de pelo castaño largo con jersey beige brindando con una copa de vino tinto en una comida junto al árbol de Navidad."
+  },
+  "texto": "Feliz Navidad 🎄🍷\n\nMesa llena, árbol encendido y la familia alrededor. No se necesita nada más.\n\n¿Qué plato no puede faltar en tu mesa hoy?",
+  "hashtags": [
+    "lunasimarro",
+    "feliznavidad",
+    "comidadenavidad",
+    "navidadenfamilia",
+    "navidad2026"
+  ],
+  "etiqueta_ia": true,
+  "colaboracion_pagada": false,
+  "publicar_en": "2026-12-25T13:30:00+01:00",
+  "origen_web": {
+    "slug": "785f0595-a379-4113-b964-18210c66e9dd",
+    "doc": "2026-12-25-comida-familiar-b"
+  },
+  "aprobacion": {
+    "por": "Ramón",
+    "en": "2026-12-20T17:09:26+01:00",
+    "referencia": "Estado ok con fecha 2026-12-25 13:30 fijada por ramon en su web Fotos de Luna (flujo pedido por ramon el 20-12: «diga esta si esta no, y segun las que elija las publicas»)",
+    "sha256": "c3e0f7e9db3dc9cee61fbe8d11c74459d75476a19502b39954500d3ac1097ce9",
+    "texto_sha256": "64502439d3c62d3d5234e156750b5fd1ecd887865b5f03177469f7b89220d766"
+  }
+}

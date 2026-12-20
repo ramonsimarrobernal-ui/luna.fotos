@@ -1,0 +1,34 @@
+{
+  "id": "2027-01-02-propositos-cafeteria-a",
+  "titulo": "2027-01-02-propositos-cafeteria-a",
+  "pieza": {
+    "tipo": "imagen",
+    "archivo_repo": "fotos/2027-01-02-propositos-cafeteria-a.jpg",
+    "urls": [
+      "https://raw.githubusercontent.com/ramonsimarrobernal-ui/luna.fotos/64892f4fc7f9086ff001deba542da58f3c7e5a1c/fotos/2027-01-02-propositos-cafeteria-a.jpg"
+    ],
+    "alt": "Mujer de pelo castaño largo con jersey blanco de cuello alto escribiendo en una libreta junto a un café con leche."
+  },
+  "texto": "Propósitos 2027, versión café ☕\n\nMenos prisas, más planes que me hagan feliz. El resto, ya veremos.\n\n¿Cuál es el tuyo este año?",
+  "hashtags": [
+    "lunasimarro",
+    "propositos2027",
+    "añonuevo",
+    "cafeteria",
+    "nuevoscomienzos"
+  ],
+  "etiqueta_ia": true,
+  "colaboracion_pagada": false,
+  "publicar_en": "2027-01-02T13:30:00+01:00",
+  "origen_web": {
+    "slug": "785f0595-a379-4113-b964-18210c66e9dd",
+    "doc": "2027-01-02-propositos-cafeteria-a"
+  },
+  "aprobacion": {
+    "por": "Ramón",
+    "en": "2026-12-20T17:09:26+01:00",
+    "referencia": "Estado ok con fecha 2027-01-02 13:30 fijada por ramon en su web Fotos de Luna (flujo pedido por ramon el 20-12: «diga esta si esta no, y segun las que elija las publicas»)",
+    "sha256": "f8d128efee1a7eea89e24d561ebd6982f34d2ed1786b943ee271d25e483a898d",
+    "texto_sha256": "daea04e0f3ec7df828888713d2a634ee4d2bf36fbcdb7490623f8418592ccaf4"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "2026-12-29-gimnasio-a",
+  "titulo": "2026-12-29-gimnasio-a",
+  "pieza": {
+    "tipo": "imagen",
+    "archivo_repo": "fotos/2026-12-29-gimnasio-a.jpg",
+    "urls": [
+      "https://raw.githubusercontent.com/ramonsimarrobernal-ui/luna.fotos/64892f4fc7f9086ff001deba542da58f3c7e5a1c/fotos/2026-12-29-gimnasio-a.jpg"
+    ],
+    "alt": "Mujer de pelo castaño largo con top deportivo negro levantando una mancuerna en un gimnasio."
+  },
+  "texto": "Antes de las uvas, toca sudar 💪\n\nNo es castigo por los turrones, es quererse un poco.\n\n¿Tú entrenas en Navidad o lo dejas para enero?",
+  "hashtags": [
+    "lunasimarro",
+    "gimnasio",
+    "entrenamiento",
+    "fitnessmujer",
+    "vidasana"
+  ],
+  "etiqueta_ia": true,
+  "colaboracion_pagada": false,
+  "publicar_en": "2026-12-29T13:30:00+01:00",
+  "origen_web": {
+    "slug": "785f0595-a379-4113-b964-18210c66e9dd",
+    "doc": "2026-12-29-gimnasio-a"
+  },
+  "aprobacion": {
+    "por": "Ramón",
+    "en": "2026-12-20T17:09:26+01:00",
+    "referencia": "Estado ok con fecha 2026-12-29 13:30 fijada por ramon en su web Fotos de Luna (flujo pedido por ramon el 20-12: «diga esta si esta no, y segun las que elija las publicas»)",
+    "sha256": "b49a7b578e59b6d2f7b33607e0e66bfde7e3d3da648d652ed541ef115a913061",
+    "texto_sha256": "f42d4021c72551d8f81921cbc6f6aeea7c0a7f3ab398b84258cb48edde902da4"
+  }
+}
