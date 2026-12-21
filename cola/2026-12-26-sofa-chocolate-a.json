@@ -1,0 +1,34 @@
+{
+  "id": "2026-12-26-sofa-chocolate-a",
+  "titulo": "Sofá con chocolate (A)",
+  "pieza": {
+    "tipo": "imagen",
+    "archivo_repo": "fotos/2026-12-26-sofa-chocolate-a.jpg",
+    "urls": [
+      "https://raw.githubusercontent.com/ramonsimarrobernal-ui/luna.fotos/837ba9b6b35858407644dd85c332ddc629734911/fotos/2026-12-26-sofa-chocolate-a.jpg"
+    ],
+    "alt": "Mujer de pelo castaño largo con ropa cómoda gris y una manta sujetando una taza en el sofá, con el árbol de Navidad detrás."
+  },
+  "texto": "El día después 🛋️\n\nPijama, manta y chocolate caliente. Hoy no hay más plan que el sofá.\n\n¿Cómo sobrevives tú al día después de Navidad?",
+  "hashtags": [
+    "lunasimarro",
+    "diadesofa",
+    "chocolatecaliente",
+    "planencasa",
+    "navidad2026"
+  ],
+  "etiqueta_ia": true,
+  "colaboracion_pagada": false,
+  "publicar_en": "2026-12-26T13:30:00+01:00",
+  "origen_web": {
+    "slug": "785f0595-a379-4113-b964-18210c66e9dd",
+    "doc": "2026-12-26-sofa-chocolate-a"
+  },
+  "aprobacion": {
+    "por": "Ramón",
+    "en": "2026-12-21T09:12:00+01:00",
+    "referencia": "Ramón, 21-12 09:12 en el hilo «Publicar fotos de Luna entre reels»: «he revisado y borrado las que no me gustan, C:\\Users\\ramon\\OneDrive\\Documentos\\Luna-Studio\\05-produccion\\2026-12-20-fotos-luna\\fotos-luna el resto estan aqui para programar»",
+    "sha256": "b33c89fc13fc1e36155ce5885accc7253f2553f1d7f8e7617e99bec9a60ef692",
+    "texto_sha256": "827d730faea973527f9263e9a3c78ec328714fe0abf6344a091115e5932df3d8"
+  }
+}

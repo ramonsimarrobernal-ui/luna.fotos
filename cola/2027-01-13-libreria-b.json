@@ -1,0 +1,34 @@
+{
+  "id": "2027-01-13-libreria-b",
+  "titulo": "Librería (B)",
+  "pieza": {
+    "tipo": "imagen",
+    "archivo_repo": "fotos/2027-01-13-libreria-b.jpg",
+    "urls": [
+      "https://raw.githubusercontent.com/ramonsimarrobernal-ui/luna.fotos/837ba9b6b35858407644dd85c332ddc629734911/fotos/2027-01-13-libreria-b.jpg"
+    ],
+    "alt": "Mujer de pelo castaño largo con abrigo camel hojeando un libro abierto en una librería."
+  },
+  "texto": "Prometí que solo venía a mirar 📚\n\nSpoiler: no salí con las manos vacías.\n\n¿Libro en papel o en e-book?",
+  "hashtags": [
+    "lunasimarro",
+    "librerias",
+    "leer",
+    "amantesdeloslibros",
+    "libros"
+  ],
+  "etiqueta_ia": true,
+  "colaboracion_pagada": false,
+  "publicar_en": "2027-01-13T13:30:00+01:00",
+  "origen_web": {
+    "slug": "785f0595-a379-4113-b964-18210c66e9dd",
+    "doc": "2027-01-13-libreria-b"
+  },
+  "aprobacion": {
+    "por": "Ramón",
+    "en": "2026-12-21T09:12:00+01:00",
+    "referencia": "Ramón, 21-12 09:12 en el hilo «Publicar fotos de Luna entre reels»: «he revisado y borrado las que no me gustan, C:\\Users\\ramon\\OneDrive\\Documentos\\Luna-Studio\\05-produccion\\2026-12-20-fotos-luna\\fotos-luna el resto estan aqui para programar»",
+    "sha256": "6d2746da9e582d6fb76198a7cae421637084fb442e051d56dc4c6b5afcc03c6d",
+    "texto_sha256": "a3774f65ee8b168d2d8296629f0d47864dcfef69640f1fe545a1d2cecb871f28"
+  }
+}

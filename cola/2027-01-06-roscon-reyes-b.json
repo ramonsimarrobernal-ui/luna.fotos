@@ -1,0 +1,34 @@
+{
+  "id": "2027-01-06-roscon-reyes-b",
+  "titulo": "Roscón de Reyes (B)",
+  "pieza": {
+    "tipo": "imagen",
+    "archivo_repo": "fotos/2027-01-06-roscon-reyes-b.jpg",
+    "urls": [
+      "https://raw.githubusercontent.com/ramonsimarrobernal-ui/luna.fotos/837ba9b6b35858407644dd85c332ddc629734911/fotos/2027-01-06-roscon-reyes-b.jpg"
+    ],
+    "alt": "Mujer de pelo castaño largo con jersey granate cortando un roscón de Reyes en una mesa con tazas de café."
+  },
+  "texto": "¡Felices Reyes! 👑\n\nRoscón en la mesa, café recién hecho y la gran pregunta: ¿a quién le toca el haba?\n\n¿Nata, trufa o sin relleno?",
+  "hashtags": [
+    "lunasimarro",
+    "roscondereyes",
+    "diadereyes",
+    "reyesmagos",
+    "desayuno"
+  ],
+  "etiqueta_ia": true,
+  "colaboracion_pagada": false,
+  "publicar_en": "2027-01-06T13:30:00+01:00",
+  "origen_web": {
+    "slug": "785f0595-a379-4113-b964-18210c66e9dd",
+    "doc": "2027-01-06-roscon-reyes-b"
+  },
+  "aprobacion": {
+    "por": "Ramón",
+    "en": "2026-12-21T09:12:00+01:00",
+    "referencia": "Ramón, 21-12 09:12 en el hilo «Publicar fotos de Luna entre reels»: «he revisado y borrado las que no me gustan, C:\\Users\\ramon\\OneDrive\\Documentos\\Luna-Studio\\05-produccion\\2026-12-20-fotos-luna\\fotos-luna el resto estan aqui para programar»",
+    "sha256": "7ef3e94ce498939426ae2ec00a4a3733622a0811c029f3d673cdd37058c00e88",
+    "texto_sha256": "b16b7e875f01702e1d6ff826a4504a4d7d2f1e57131928019c35ed7382ed4fd8"
+  }
+}

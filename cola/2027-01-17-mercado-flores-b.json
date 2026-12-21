@@ -1,0 +1,34 @@
+{
+  "id": "2027-01-17-mercado-flores-b",
+  "titulo": "Mercado de flores (B)",
+  "pieza": {
+    "tipo": "imagen",
+    "archivo_repo": "fotos/2027-01-17-mercado-flores-b.jpg",
+    "urls": [
+      "https://raw.githubusercontent.com/ramonsimarrobernal-ui/luna.fotos/837ba9b6b35858407644dd85c332ddc629734911/fotos/2027-01-17-mercado-flores-b.jpg"
+    ],
+    "alt": "Mujer de pelo castaño largo con jersey crema sujetando un ramo de tulipanes blancos en un mercado de flores."
+  },
+  "texto": "Domingo de mercado de flores 🌷\n\nMe he llevado tulipanes blancos. La casa ya huele distinto.\n\n¿Cuál es tu flor favorita?",
+  "hashtags": [
+    "lunasimarro",
+    "mercadodeflores",
+    "tulipanes",
+    "domingo",
+    "flores"
+  ],
+  "etiqueta_ia": true,
+  "colaboracion_pagada": false,
+  "publicar_en": "2027-01-17T13:30:00+01:00",
+  "origen_web": {
+    "slug": "785f0595-a379-4113-b964-18210c66e9dd",
+    "doc": "2027-01-17-mercado-flores-b"
+  },
+  "aprobacion": {
+    "por": "Ramón",
+    "en": "2026-12-21T09:12:00+01:00",
+    "referencia": "Ramón, 21-12 09:12 en el hilo «Publicar fotos de Luna entre reels»: «he revisado y borrado las que no me gustan, C:\\Users\\ramon\\OneDrive\\Documentos\\Luna-Studio\\05-produccion\\2026-12-20-fotos-luna\\fotos-luna el resto estan aqui para programar»",
+    "sha256": "114953b82790374dbcc7140aaf302f533ea23891a303df2a315c93bb8d6a9e93",
+    "texto_sha256": "8d6fc682a5f474274646c7e79cd97cbcbb8e61f8b4d9418d1ca2b0d3f77b5ae5"
+  }
+}

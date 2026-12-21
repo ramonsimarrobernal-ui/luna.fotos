@@ -1,0 +1,34 @@
+{
+  "id": "2027-01-03-lectura-ventana-b",
+  "titulo": "Lectura junto a la ventana (B)",
+  "pieza": {
+    "tipo": "imagen",
+    "archivo_repo": "fotos/2027-01-03-lectura-ventana-b.jpg",
+    "urls": [
+      "https://raw.githubusercontent.com/ramonsimarrobernal-ui/luna.fotos/837ba9b6b35858407644dd85c332ddc629734911/fotos/2027-01-03-lectura-ventana-b.jpg"
+    ],
+    "alt": "Mujer de pelo castaño largo con jersey gris leyendo un libro junto a una ventana con lluvia y una taza de té."
+  },
+  "texto": "Domingo de lluvia, té y libro 🌧️📖\n\nLa ventana empañada y yo sin ninguna intención de salir de aquí.\n\n¿Qué estás leyendo ahora mismo?",
+  "hashtags": [
+    "lunasimarro",
+    "domingodelluvia",
+    "leer",
+    "teylibro",
+    "planencasa"
+  ],
+  "etiqueta_ia": true,
+  "colaboracion_pagada": false,
+  "publicar_en": "2027-01-03T13:30:00+01:00",
+  "origen_web": {
+    "slug": "785f0595-a379-4113-b964-18210c66e9dd",
+    "doc": "2027-01-03-lectura-ventana-b"
+  },
+  "aprobacion": {
+    "por": "Ramón",
+    "en": "2026-12-21T09:12:00+01:00",
+    "referencia": "Ramón, 21-12 09:12 en el hilo «Publicar fotos de Luna entre reels»: «he revisado y borrado las que no me gustan, C:\\Users\\ramon\\OneDrive\\Documentos\\Luna-Studio\\05-produccion\\2026-12-20-fotos-luna\\fotos-luna el resto estan aqui para programar»",
+    "sha256": "64adf39fd32f20215a66b30f052958c8062fdd3a35295679cc4028f5f5bb5242",
+    "texto_sha256": "90417d3d37c3663b2958de6eb056c51c7af0187ff306ca170f08d16a17c7e6c0"
+  }
+}

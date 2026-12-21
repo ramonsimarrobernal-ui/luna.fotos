@@ -1,0 +1,34 @@
+{
+  "id": "2027-01-13-libreria-a",
+  "titulo": "Librería (A)",
+  "pieza": {
+    "tipo": "imagen",
+    "archivo_repo": "fotos/2027-01-13-libreria-a.jpg",
+    "urls": [
+      "https://raw.githubusercontent.com/ramonsimarrobernal-ui/luna.fotos/837ba9b6b35858407644dd85c332ddc629734911/fotos/2027-01-13-libreria-a.jpg"
+    ],
+    "alt": "Mujer de pelo castaño largo con abrigo camel sosteniendo un libro abierto frente a una estantería llena de libros."
+  },
+  "texto": "Perderme en una librería es mi plan favorito de domingo 📚\n\nEntras a por un libro y sales con tres. Siempre.\n\n¿Qué libro me recomiendas para estas fiestas?",
+  "hashtags": [
+    "lunasimarro",
+    "librerias",
+    "amantesdeloslibros",
+    "planesdedomingo",
+    "leer"
+  ],
+  "etiqueta_ia": true,
+  "colaboracion_pagada": false,
+  "publicar_en": "2026-12-27T13:30:00+01:00",
+  "origen_web": {
+    "slug": "785f0595-a379-4113-b964-18210c66e9dd",
+    "doc": "2027-01-13-libreria-a"
+  },
+  "aprobacion": {
+    "por": "Ramón",
+    "en": "2026-12-21T09:12:00+01:00",
+    "referencia": "Ramón, 21-12 09:12 en el hilo «Publicar fotos de Luna entre reels»: «he revisado y borrado las que no me gustan, C:\\Users\\ramon\\OneDrive\\Documentos\\Luna-Studio\\05-produccion\\2026-12-20-fotos-luna\\fotos-luna el resto estan aqui para programar»",
+    "sha256": "72fbcb69fafe5e77aca6422eb68e1e3b83d68dc18fe69f74774279af2135bf70",
+    "texto_sha256": "55605d157eacb037120f4840e7988a5ec06c3cff61d97982dfd7fdb7bf0fd630"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "2027-01-01-ropa-calle-terraza-a",
+  "titulo": "Ropa de calle en terraza (A)",
+  "pieza": {
+    "tipo": "imagen",
+    "archivo_repo": "fotos/2027-01-01-ropa-calle-terraza-a.jpg",
+    "urls": [
+      "https://raw.githubusercontent.com/ramonsimarrobernal-ui/luna.fotos/837ba9b6b35858407644dd85c332ddc629734911/fotos/2027-01-01-ropa-calle-terraza-a.jpg"
+    ],
+    "alt": "Mujer de pelo castaño largo con blazer beige, camiseta blanca y vaqueros junto a una terraza en una calle empedrada."
+  },
+  "texto": "Feliz 2027 ☀️\n\nPrimer paseo del año: vaqueros, blazer y cero prisas. Así quiero empezarlo.\n\n¿Cuál es tu primer deseo para este año?",
+  "hashtags": [
+    "lunasimarro",
+    "feliz2027",
+    "anonuevo",
+    "lookdecalle",
+    "primerdiadelano"
+  ],
+  "etiqueta_ia": true,
+  "colaboracion_pagada": false,
+  "publicar_en": "2027-01-01T13:30:00+01:00",
+  "origen_web": {
+    "slug": "785f0595-a379-4113-b964-18210c66e9dd",
+    "doc": "2027-01-01-ropa-calle-terraza-a"
+  },
+  "aprobacion": {
+    "por": "Ramón",
+    "en": "2026-12-21T09:12:00+01:00",
+    "referencia": "Ramón, 21-12 09:12 en el hilo «Publicar fotos de Luna entre reels»: «he revisado y borrado las que no me gustan, C:\\Users\\ramon\\OneDrive\\Documentos\\Luna-Studio\\05-produccion\\2026-12-20-fotos-luna\\fotos-luna el resto estan aqui para programar»",
+    "sha256": "11d4aecd1dbc72ac19c0b4a7424b99405598edf755124f71b756e41e3584e675",
+    "texto_sha256": "e36965e72df85974e1e7db6324ebd35a7a5a370621c65f2d4c46b302bfac6ae4"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "2026-12-31-nochevieja-fiesta-b",
+  "titulo": "Fiesta de Nochevieja (B, tanda 2)",
+  "pieza": {
+    "tipo": "imagen",
+    "archivo_repo": "fotos/2026-12-31-nochevieja-fiesta-b.jpg",
+    "urls": [
+      "https://raw.githubusercontent.com/ramonsimarrobernal-ui/luna.fotos/837ba9b6b35858407644dd85c332ddc629734911/fotos/2026-12-31-nochevieja-fiesta-b.jpg"
+    ],
+    "alt": "Mujer de pelo castaño largo con vestido negro de lentejuelas y una copa de cava en una fiesta en una azotea de noche con la ciudad iluminada."
+  },
+  "texto": "Último brindis del año 🥂\n\nGracias 2026 por todo lo bueno y por lo que me enseñó lo malo. Esta noche se celebra.\n\n¿Con quién vas a tomar las uvas?",
+  "hashtags": [
+    "lunasimarro",
+    "nochevieja",
+    "feliz2027",
+    "findeano",
+    "fiesta"
+  ],
+  "etiqueta_ia": true,
+  "colaboracion_pagada": false,
+  "publicar_en": "2026-12-31T20:30:00+01:00",
+  "origen_web": {
+    "slug": "785f0595-a379-4113-b964-18210c66e9dd",
+    "doc": "2026-12-31-nochevieja-fiesta-b"
+  },
+  "aprobacion": {
+    "por": "Ramón",
+    "en": "2026-12-21T09:12:00+01:00",
+    "referencia": "Ramón, 21-12 09:12 en el hilo «Publicar fotos de Luna entre reels»: «he revisado y borrado las que no me gustan, C:\\Users\\ramon\\OneDrive\\Documentos\\Luna-Studio\\05-produccion\\2026-12-20-fotos-luna\\fotos-luna el resto estan aqui para programar»",
+    "sha256": "54ebf8eca11180a1c2086c8a42c887e373e86d8fa4808239037d8289e54703bc",
+    "texto_sha256": "718d6ca9b215d545635c8674825316897ef22b1c619ad29837981d9ca03d65cc"
+  }
+}

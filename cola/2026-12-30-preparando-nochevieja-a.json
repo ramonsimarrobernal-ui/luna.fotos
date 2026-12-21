@@ -1,0 +1,34 @@
+{
+  "id": "2026-12-30-preparando-nochevieja-a",
+  "titulo": "Preparando Nochevieja (A)",
+  "pieza": {
+    "tipo": "imagen",
+    "archivo_repo": "fotos/2026-12-30-preparando-nochevieja-a.jpg",
+    "urls": [
+      "https://raw.githubusercontent.com/ramonsimarrobernal-ui/luna.fotos/837ba9b6b35858407644dd85c332ddc629734911/fotos/2026-12-30-preparando-nochevieja-a.jpg"
+    ],
+    "alt": "Mujer de pelo castaño largo con bata de satén color crema poniéndose un pendiente frente a un espejo."
+  },
+  "texto": "Ensayo general para mañana ✨\n\nPendientes, bata de satén y el espejo de confidente. Ya casi está todo listo.\n\n¿Ya sabes qué te vas a poner en Nochevieja?",
+  "hashtags": [
+    "lunasimarro",
+    "nochevieja",
+    "preparandome",
+    "findeano",
+    "look"
+  ],
+  "etiqueta_ia": true,
+  "colaboracion_pagada": false,
+  "publicar_en": "2026-12-30T13:30:00+01:00",
+  "origen_web": {
+    "slug": "785f0595-a379-4113-b964-18210c66e9dd",
+    "doc": "2026-12-30-preparando-nochevieja-a"
+  },
+  "aprobacion": {
+    "por": "Ramón",
+    "en": "2026-12-21T09:12:00+01:00",
+    "referencia": "Ramón, 21-12 09:12 en el hilo «Publicar fotos de Luna entre reels»: «he revisado y borrado las que no me gustan, C:\\Users\\ramon\\OneDrive\\Documentos\\Luna-Studio\\05-produccion\\2026-12-20-fotos-luna\\fotos-luna el resto estan aqui para programar»",
+    "sha256": "b36789cdb5c0be5daff9d1f78ee67778f318fb5ef449f3345de5343237896a36",
+    "texto_sha256": "c98fe16b24c3dd2a75c25542dde9bc1c46da1f8ebc12b7b952ff6c30b0bef00f"
+  }
+}

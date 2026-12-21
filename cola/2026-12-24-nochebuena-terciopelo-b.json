@@ -1,0 +1,34 @@
+{
+  "id": "2026-12-24-nochebuena-terciopelo-b",
+  "titulo": "Nochebuena en terciopelo (B)",
+  "pieza": {
+    "tipo": "imagen",
+    "archivo_repo": "fotos/2026-12-24-nochebuena-terciopelo-b.jpg",
+    "urls": [
+      "https://raw.githubusercontent.com/ramonsimarrobernal-ui/luna.fotos/837ba9b6b35858407644dd85c332ddc629734911/fotos/2026-12-24-nochebuena-terciopelo-b.jpg"
+    ],
+    "alt": "Mujer de pelo castaño largo con vestido de terciopelo rojo sosteniendo una copa de cava junto a un árbol de Navidad y una mesa preparada."
+  },
+  "texto": "Feliz Nochebuena ✨\n\nTerciopelo rojo, una copa de cava y la mesa puesta. Esta noche se celebra en casa.\n\n¿Qué es lo que más te gusta de la Nochebuena?",
+  "hashtags": [
+    "lunasimarro",
+    "nochebuena",
+    "navidad2026",
+    "felicesfiestas",
+    "navidadencasa"
+  ],
+  "etiqueta_ia": true,
+  "colaboracion_pagada": false,
+  "publicar_en": "2026-12-24T19:00:00+01:00",
+  "origen_web": {
+    "slug": "785f0595-a379-4113-b964-18210c66e9dd",
+    "doc": "2026-12-24-nochebuena-terciopelo-b"
+  },
+  "aprobacion": {
+    "por": "Ramón",
+    "en": "2026-12-21T09:12:00+01:00",
+    "referencia": "Ramón, 21-12 09:12 en el hilo «Publicar fotos de Luna entre reels»: «he revisado y borrado las que no me gustan, C:\\Users\\ramon\\OneDrive\\Documentos\\Luna-Studio\\05-produccion\\2026-12-20-fotos-luna\\fotos-luna el resto estan aqui para programar»",
+    "sha256": "8332a62e763e4b0272f7980feb48d353049ee7174bfad19bc8f382015d735cec",
+    "texto_sha256": "1a238b235c1f5765e6b248ec37abefc922dc4ee5584e5cc2f2a7c7d0d084b7d4"
+  }
+}

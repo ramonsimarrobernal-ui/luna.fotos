@@ -1,0 +1,34 @@
+{
+  "id": "2027-01-10-brunch-amigas-b",
+  "titulo": "Brunch con amigas (B)",
+  "pieza": {
+    "tipo": "imagen",
+    "archivo_repo": "fotos/2027-01-10-brunch-amigas-b.jpg",
+    "urls": [
+      "https://raw.githubusercontent.com/ramonsimarrobernal-ui/luna.fotos/837ba9b6b35858407644dd85c332ddc629734911/fotos/2027-01-10-brunch-amigas-b.jpg"
+    ],
+    "alt": "Mujer de pelo castaño largo con blusa crema levantando un vaso de zumo de naranja en un brunch con amigas."
+  },
+  "texto": "Brunch de domingo con las de siempre 🥑\n\nZumo de naranja, tostadas de aguacate y risas de esas que duran horas.\n\n¿Etiqueta a quien te llevarías a un brunch?",
+  "hashtags": [
+    "lunasimarro",
+    "brunch",
+    "amigas",
+    "domingo",
+    "planesconamigas"
+  ],
+  "etiqueta_ia": true,
+  "colaboracion_pagada": false,
+  "publicar_en": "2027-01-10T13:30:00+01:00",
+  "origen_web": {
+    "slug": "785f0595-a379-4113-b964-18210c66e9dd",
+    "doc": "2027-01-10-brunch-amigas-b"
+  },
+  "aprobacion": {
+    "por": "Ramón",
+    "en": "2026-12-21T09:12:00+01:00",
+    "referencia": "Ramón, 21-12 09:12 en el hilo «Publicar fotos de Luna entre reels»: «he revisado y borrado las que no me gustan, C:\\Users\\ramon\\OneDrive\\Documentos\\Luna-Studio\\05-produccion\\2026-12-20-fotos-luna\\fotos-luna el resto estan aqui para programar»",
+    "sha256": "c3743d0a0ae032a7012c2acc0a48f5f1be5b2a83fd0fffe7152066f46c53cdc5",
+    "texto_sha256": "c66368d37acddc523a928e64d96f16b651e1602eb139f02f558a18df5e00da05"
+  }
+}
