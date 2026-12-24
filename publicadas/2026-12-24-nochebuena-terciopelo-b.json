@@ -30,5 +30,13 @@
     "referencia": "Ramón, 21-12 09:12 en el hilo «Publicar fotos de Luna entre reels»: «he revisado y borrado las que no me gustan, C:\\Users\\ramon\\OneDrive\\Documentos\\Luna-Studio\\05-produccion\\2026-12-20-fotos-luna\\fotos-luna el resto estan aqui para programar»",
     "sha256": "8332a62e763e4b0272f7980feb48d353049ee7174bfad19bc8f382015d735cec",
     "texto_sha256": "1a238b235c1f5765e6b248ec37abefc922dc4ee5584e5cc2f2a7c7d0d084b7d4"
+  },
+  "resultado": {
+    "instagram": {
+      "media_id": "18133366235483017",
+      "enlace": "https://www.instagram.com/p/DhV3R4liV-a/",
+      "publicado_en": "2026-12-24T19:37:58+01:00",
+      "por": "GitHub Actions"
+    }
   }
 }
