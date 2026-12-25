@@ -30,5 +30,13 @@
     "referencia": "Estado ok con fecha 2026-12-25 13:30 fijada por ramon en su web Fotos de Luna (flujo pedido por ramon el 20-12: «diga esta si esta no, y segun las que elija las publicas»)",
     "sha256": "c3e0f7e9db3dc9cee61fbe8d11c74459d75476a19502b39954500d3ac1097ce9",
     "texto_sha256": "64502439d3c62d3d5234e156750b5fd1ecd887865b5f03177469f7b89220d766"
+  },
+  "resultado": {
+    "instagram": {
+      "media_id": "18121411817040298",
+      "enlace": "https://www.instagram.com/p/DhXy3p8pRw8/",
+      "publicado_en": "2026-12-25T13:37:53+01:00",
+      "por": "GitHub Actions"
+    }
   }
 }
