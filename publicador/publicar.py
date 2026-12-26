@@ -23,6 +23,7 @@ from pathlib import Path
 RAIZ = Path(__file__).resolve().parent.parent
 COLA, PUBLICADAS, ERRORES = RAIZ / "cola", RAIZ / "publicadas", RAIZ / "errores"
 AVISOS = RAIZ / "AVISOS.md"
+SEGUIDORES = RAIZ / "seguidores.csv"
 GRAPH = os.environ.get("META_GRAPH", "https://graph.facebook.com")
 IG_ID = os.environ.get("IG_USER_ID", "17841475001775157")
 TOKEN = os.environ.get("META_TOKEN", "")
@@ -109,6 +110,21 @@ def mover(ruta, carpeta, ficha):
     ruta.unlink()
 
 
+def anotar_seguidores(motivo):
+    """Apunta en seguidores.csv cuántos seguidores tiene la cuenta en este momento."""
+    try:
+        perfil = api("GET", IG_ID, {"fields": "followers_count,media_count"})
+    except Exception as exc:  # noqa: BLE001  (si falla, la publicación sigue valiendo)
+        print(f"No se pudieron leer los seguidores: {limpiar(str(exc))}")
+        return None
+    nuevo = not SEGUIDORES.exists()
+    with SEGUIDORES.open("a", encoding="utf-8") as f:
+        if nuevo:
+            f.write("fecha_hora_madrid,motivo,seguidores,publicaciones\n")
+        f.write(f"{ahora().astimezone(MADRID).strftime('%Y-%m-%d %H:%M')},{motivo},{perfil.get('followers_count')},{perfil.get('media_count')}\n")
+    return perfil.get("followers_count")
+
+
 def ciclo():
     if (RAIZ / "PAUSA").exists():
         print("En pausa (existe el archivo PAUSA).")
@@ -126,8 +142,12 @@ def ciclo():
         try:
             comprobar(ficha)
             ficha["resultado"] = {"instagram": publicar(ficha)}
+            seg = anotar_seguidores(ficha["id"])
+            if seg is not None:
+                ficha["resultado"]["seguidores"] = seg
             mover(ruta, PUBLICADAS, ficha)
-            aviso(f"{ficha['id']} publicado en instagram: {ficha['resultado']['instagram']['enlace']}")
+            aviso(f"{ficha['id']} publicado en instagram: {ficha['resultado']['instagram']['enlace']}"
+                  + (f" · seguidores: {seg}" if seg is not None else ""))
         except Exception as exc:  # noqa: BLE001
             ficha["error"] = limpiar(str(exc))
             mover(ruta, ERRORES, ficha)
@@ -136,6 +156,10 @@ def ciclo():
 
 def prueba_lectura():
     perfil = api("GET", IG_ID, {"fields": "username,followers_count,media_count"})
+    anotar_seguidores("lectura")
+    medios = api("GET", f"{IG_ID}/media", {"fields": "timestamp,media_type,like_count,comments_count,permalink", "limit": "40"})
+    for m in medios.get("data", []):
+        print(f"{m.get('timestamp')} {m.get('media_type')} likes={m.get('like_count')} coment={m.get('comments_count')} {m.get('permalink')}")
     print(f"@{perfil.get('username')} · seguidores {perfil.get('followers_count')} · publicaciones {perfil.get('media_count')}")
 
 
