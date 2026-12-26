@@ -1,0 +1,34 @@
+{
+  "id": "t4-2027-03-08-escritorio-lampara",
+  "titulo": "Escritorio con lámpara",
+  "pieza": {
+    "tipo": "imagen",
+    "archivo_repo": "fotos/t4-2027-03-08-escritorio-lampara.jpg",
+    "urls": [
+      "https://raw.githubusercontent.com/ramonsimarrobernal-ui/luna.fotos/cd779835a57dbff36b7117b2d1e7451ef5bff230/fotos/t4-2027-03-08-escritorio-lampara.jpg"
+    ],
+    "alt": "Mujer de pelo castaño largo con camisa blanca y chaleco negro sentada en un escritorio con lámpara verde y libros detrás."
+  },
+  "texto": "Lunes de despacho 📚\n\nLámpara verde, libros antiguos y mucho que hacer.\n\n¿Lista para la semana?",
+  "hashtags": [
+    "lunasimarro",
+    "lunes",
+    "oficina",
+    "trabajo",
+    "estilo"
+  ],
+  "etiqueta_ia": true,
+  "colaboracion_pagada": false,
+  "publicar_en": "2027-01-18T13:30:00+01:00",
+  "origen_web": {
+    "slug": "785f0595-a379-4113-b964-18210c66e9dd",
+    "doc": "t4-2027-03-08-escritorio-lampara"
+  },
+  "aprobacion": {
+    "por": "Ramón",
+    "en": "2026-12-26T21:19:54+01:00",
+    "referencia": "Ramón marcó la foto como ok en su web Fotos de Luna; fecha 2027-01-18 13:30 puesta al ordenar sus fotos aprobadas a petición suya (26-12 21:21: «ahora ya te he dicho las que me gustan, ordenalas para poder ir publicando»)",
+    "sha256": "5a34ce52e8aba2571a89d4f34b76c59343db36a745aeb3eb0463e254c84e003a",
+    "texto_sha256": "f462b7e49bfb0b63eee45d0d6cd551114bb38eb910c94ec5ab81fcdcc2e7cf59"
+  }
+}

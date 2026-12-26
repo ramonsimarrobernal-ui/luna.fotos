@@ -19,7 +19,7 @@
   ],
   "etiqueta_ia": true,
   "colaboracion_pagada": false,
-  "publicar_en": "2027-05-15T13:30:00+02:00",
+  "publicar_en": "2027-01-23T13:30:00+01:00",
   "origen_web": {
     "slug": "785f0595-a379-4113-b964-18210c66e9dd",
     "doc": "2027-01-23-rocas-byn"
@@ -27,7 +27,7 @@
   "aprobacion": {
     "por": "Ramón",
     "en": "2026-12-26T10:12:19+01:00",
-    "referencia": "Ramón marcó la foto como ok y fijó fecha 2027-05-15 13:30 en su web Fotos de Luna",
+    "referencia": "Ramón marcó la foto como ok en su web Fotos de Luna; fecha 2027-01-23 13:30 puesta al ordenar sus fotos aprobadas a petición suya (26-12 21:21: «ahora ya te he dicho las que me gustan, ordenalas para poder ir publicando»)",
     "sha256": "b96d0dea512be8ddc92f4e3d2fd3c7d3476e2387098094655b1d0b09effdce40",
     "texto_sha256": "8394dbb771f6c67d1e30c853b210ff4d75b7c672a52744228dcef38d24bf3fbc"
   }

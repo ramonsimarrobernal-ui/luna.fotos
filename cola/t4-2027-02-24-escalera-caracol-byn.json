@@ -1,0 +1,34 @@
+{
+  "id": "t4-2027-02-24-escalera-caracol-byn",
+  "titulo": "Escalera de caracol (blanco y negro)",
+  "pieza": {
+    "tipo": "imagen",
+    "archivo_repo": "fotos/t4-2027-02-24-escalera-caracol-byn.jpg",
+    "urls": [
+      "https://raw.githubusercontent.com/ramonsimarrobernal-ui/luna.fotos/cd779835a57dbff36b7117b2d1e7451ef5bff230/fotos/t4-2027-02-24-escalera-caracol-byn.jpg"
+    ],
+    "alt": "Foto en blanco y negro de una mujer de pelo largo con vestido negro en una escalera de caracol metálica."
+  },
+  "texto": "Subiendo despacio 🖤\n\nUna escalera de caracol y un vestido negro largo.\n\n¿Subes o bajas?",
+  "hashtags": [
+    "lunasimarro",
+    "blancoynegro",
+    "escalera",
+    "vestidonegro",
+    "arquitectura"
+  ],
+  "etiqueta_ia": true,
+  "colaboracion_pagada": false,
+  "publicar_en": "2027-02-15T13:30:00+01:00",
+  "origen_web": {
+    "slug": "785f0595-a379-4113-b964-18210c66e9dd",
+    "doc": "t4-2027-02-24-escalera-caracol-byn"
+  },
+  "aprobacion": {
+    "por": "Ramón",
+    "en": "2026-12-26T21:18:51+01:00",
+    "referencia": "Ramón marcó la foto como ok en su web Fotos de Luna; fecha 2027-02-15 13:30 puesta al ordenar sus fotos aprobadas a petición suya (26-12 21:21: «ahora ya te he dicho las que me gustan, ordenalas para poder ir publicando»)",
+    "sha256": "4d32f2bdd2d846635c64f622d79a9d49247c6d64a43bad41406e5fb929a42b40",
+    "texto_sha256": "1402fcd5bc77f6d1b0bb6728da9d5cfbac9fdca48607e19c26cf2b5c54581046"
+  }
+}

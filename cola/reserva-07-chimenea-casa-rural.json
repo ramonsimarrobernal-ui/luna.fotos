@@ -1,0 +1,34 @@
+{
+  "id": "reserva-07-chimenea-casa-rural",
+  "titulo": "Reserva: chimenea",
+  "pieza": {
+    "tipo": "imagen",
+    "archivo_repo": "fotos/reserva-07-chimenea-casa-rural.jpg",
+    "urls": [
+      "https://raw.githubusercontent.com/ramonsimarrobernal-ui/luna.fotos/cd779835a57dbff36b7117b2d1e7451ef5bff230/fotos/reserva-07-chimenea-casa-rural.jpg"
+    ],
+    "alt": "Mujer de pelo castaño largo con jersey de punto sentada junto a una chimenea encendida en una casa rural."
+  },
+  "texto": "Fin de semana de chimenea 🔥\n\nCasa rural, leña crujiendo y cero cobertura.\n\n¿Te escaparías conmigo?",
+  "hashtags": [
+    "lunasimarro",
+    "casarural",
+    "chimenea",
+    "escapada",
+    "invierno"
+  ],
+  "etiqueta_ia": true,
+  "colaboracion_pagada": false,
+  "publicar_en": "2027-02-21T13:30:00+01:00",
+  "origen_web": {
+    "slug": "785f0595-a379-4113-b964-18210c66e9dd",
+    "doc": "reserva-07-chimenea-casa-rural"
+  },
+  "aprobacion": {
+    "por": "Ramón",
+    "en": "2026-12-26T10:18:13+01:00",
+    "referencia": "Ramón marcó la foto como ok en su web Fotos de Luna; fecha 2027-02-21 13:30 puesta al ordenar sus fotos aprobadas a petición suya (26-12 21:21: «ahora ya te he dicho las que me gustan, ordenalas para poder ir publicando»)",
+    "sha256": "f8132d579dc7b2a0f5adbd12496cc2e809ba8a0befee46786186c612298695d8",
+    "texto_sha256": "22133fdf65e92b922f5888ffb64be7989759922078b4929727452413ee0f78ae"
+  }
+}

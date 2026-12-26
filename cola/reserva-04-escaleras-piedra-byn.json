@@ -1,0 +1,34 @@
+{
+  "id": "reserva-04-escaleras-piedra-byn",
+  "titulo": "Reserva: escaleras de piedra (blanco y negro)",
+  "pieza": {
+    "tipo": "imagen",
+    "archivo_repo": "fotos/reserva-04-escaleras-piedra-byn.jpg",
+    "urls": [
+      "https://raw.githubusercontent.com/ramonsimarrobernal-ui/luna.fotos/cd779835a57dbff36b7117b2d1e7451ef5bff230/fotos/reserva-04-escaleras-piedra-byn.jpg"
+    ],
+    "alt": "Foto en blanco y negro de una mujer de pelo largo con abrigo negro sentada en unas escaleras de piedra con la mano en la barbilla."
+  },
+  "texto": "Sentarse un momento y dejar que la ciudad siga sin ti 🖤\n\nUna escalera de piedra, un abrigo y nada de prisa.\n\n¿Color o blanco y negro?",
+  "hashtags": [
+    "lunasimarro",
+    "blancoynegro",
+    "retrato",
+    "ciudad",
+    "pausa"
+  ],
+  "etiqueta_ia": true,
+  "colaboracion_pagada": false,
+  "publicar_en": "2027-01-26T13:30:00+01:00",
+  "origen_web": {
+    "slug": "785f0595-a379-4113-b964-18210c66e9dd",
+    "doc": "reserva-04-escaleras-piedra-byn"
+  },
+  "aprobacion": {
+    "por": "Ramón",
+    "en": "2026-12-26T10:17:28+01:00",
+    "referencia": "Ramón marcó la foto como ok en su web Fotos de Luna; fecha 2027-01-26 13:30 puesta al ordenar sus fotos aprobadas a petición suya (26-12 21:21: «ahora ya te he dicho las que me gustan, ordenalas para poder ir publicando»)",
+    "sha256": "1439da6c7eadd947de3d7cdf16c34f8f8c21555410f1e7b15598609238fbeb9f",
+    "texto_sha256": "c0658270f695780a073f9c3651c4ec8f08ede409c11def2d3221667b487d5928"
+  }
+}

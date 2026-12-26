@@ -1,0 +1,34 @@
+{
+  "id": "t4-2027-02-17-sofa-punto-byn",
+  "titulo": "Sofá y punto (blanco y negro)",
+  "pieza": {
+    "tipo": "imagen",
+    "archivo_repo": "fotos/t4-2027-02-17-sofa-punto-byn.jpg",
+    "urls": [
+      "https://raw.githubusercontent.com/ramonsimarrobernal-ui/luna.fotos/cd779835a57dbff36b7117b2d1e7451ef5bff230/fotos/t4-2027-02-17-sofa-punto-byn.jpg"
+    ],
+    "alt": "Foto en blanco y negro de una mujer de pelo largo con jersey de punto grueso recostada en un sofá."
+  },
+  "texto": "Jersey gordo y sofá 🖤\n\nEl mejor plan de invierno no tiene horario.\n\n¿Manta o jersey?",
+  "hashtags": [
+    "lunasimarro",
+    "blancoynegro",
+    "sofa",
+    "invierno",
+    "calma"
+  ],
+  "etiqueta_ia": true,
+  "colaboracion_pagada": false,
+  "publicar_en": "2027-01-22T13:30:00+01:00",
+  "origen_web": {
+    "slug": "785f0595-a379-4113-b964-18210c66e9dd",
+    "doc": "t4-2027-02-17-sofa-punto-byn"
+  },
+  "aprobacion": {
+    "por": "Ramón",
+    "en": "2026-12-26T21:17:43+01:00",
+    "referencia": "Ramón marcó la foto como ok en su web Fotos de Luna; fecha 2027-01-22 13:30 puesta al ordenar sus fotos aprobadas a petición suya (26-12 21:21: «ahora ya te he dicho las que me gustan, ordenalas para poder ir publicando»)",
+    "sha256": "7d079c989d3d21f56d628a1e0f4965c092965e442f8e1e830ec750e9c2fc1a11",
+    "texto_sha256": "2f9f6688427a2fec73e76f739d3c10876c419111d26cd34f12f98b6d1861d947"
+  }
+}

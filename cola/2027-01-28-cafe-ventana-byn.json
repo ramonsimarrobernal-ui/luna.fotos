@@ -1,0 +1,34 @@
+{
+  "id": "2027-01-28-cafe-ventana-byn",
+  "titulo": "Café (blanco y negro)",
+  "pieza": {
+    "tipo": "imagen",
+    "archivo_repo": "fotos/2027-01-28-cafe-ventana-byn.jpg",
+    "urls": [
+      "https://raw.githubusercontent.com/ramonsimarrobernal-ui/luna.fotos/cd779835a57dbff36b7117b2d1e7451ef5bff230/fotos/2027-01-28-cafe-ventana-byn.jpg"
+    ],
+    "alt": "Foto en blanco y negro de una mujer de pelo largo con jersey de cuello alto tomando un café junto a la ventana de una cafetería."
+  },
+  "texto": "Un café, una ventana y nada de prisa ☕\n\nLos mejores pensamientos llegan así, mirando la calle.\n\n¿Cómo tomas tú el café?",
+  "hashtags": [
+    "lunasimarro",
+    "blancoynegro",
+    "cafe",
+    "pausa",
+    "momentos"
+  ],
+  "etiqueta_ia": true,
+  "colaboracion_pagada": false,
+  "publicar_en": "2027-02-22T13:30:00+01:00",
+  "origen_web": {
+    "slug": "785f0595-a379-4113-b964-18210c66e9dd",
+    "doc": "2027-01-28-cafe-ventana-byn"
+  },
+  "aprobacion": {
+    "por": "Ramón",
+    "en": "2026-12-26T10:13:28+01:00",
+    "referencia": "Ramón marcó la foto como ok en su web Fotos de Luna; fecha 2027-02-22 13:30 puesta al ordenar sus fotos aprobadas a petición suya (26-12 21:21: «ahora ya te he dicho las que me gustan, ordenalas para poder ir publicando»)",
+    "sha256": "b290771270519972a0827129c4a4cc23eac376987859a2954a9d355a1f129657",
+    "texto_sha256": "e30718132a91f8e678d058a50aa2fe56a4af3f6f7d3d4897be4532354c9e0f85"
+  }
+}

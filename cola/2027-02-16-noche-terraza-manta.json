@@ -1,0 +1,34 @@
+{
+  "id": "2027-02-16-noche-terraza-manta",
+  "titulo": "Terraza de noche con manta",
+  "pieza": {
+    "tipo": "imagen",
+    "archivo_repo": "fotos/2027-02-16-noche-terraza-manta.jpg",
+    "urls": [
+      "https://raw.githubusercontent.com/ramonsimarrobernal-ui/luna.fotos/cd779835a57dbff36b7117b2d1e7451ef5bff230/fotos/2027-02-16-noche-terraza-manta.jpg"
+    ],
+    "alt": "Mujer de pelo castaño largo con una manta beige sentada en una terraza de noche con luces colgantes."
+  },
+  "texto": "Noche de terraza con manta 🌙\n\nHace frío, pero estas lucecitas lo merecen.\n\n¿Plan de noche favorito?",
+  "hashtags": [
+    "lunasimarro",
+    "terraza",
+    "noche",
+    "manta",
+    "calma"
+  ],
+  "etiqueta_ia": true,
+  "colaboracion_pagada": false,
+  "publicar_en": "2027-02-24T20:30:00+01:00",
+  "origen_web": {
+    "slug": "785f0595-a379-4113-b964-18210c66e9dd",
+    "doc": "2027-02-16-noche-terraza-manta"
+  },
+  "aprobacion": {
+    "por": "Ramón",
+    "en": "2026-12-26T10:16:47+01:00",
+    "referencia": "Ramón marcó la foto como ok en su web Fotos de Luna; fecha 2027-02-24 20:30 puesta al ordenar sus fotos aprobadas a petición suya (26-12 21:21: «ahora ya te he dicho las que me gustan, ordenalas para poder ir publicando»)",
+    "sha256": "b4084531f0b3d2595cda96c45804403de407c27fb77089d87f3ea69c6549c264",
+    "texto_sha256": "51a2db78b8d34a3f7c97cb8fb2fa116119dfa6a0b8be6056f71cb06ff999bc94"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "t4-2027-01-14-cocina-luz",
+  "titulo": "Café en la cocina con luz",
+  "pieza": {
+    "tipo": "imagen",
+    "archivo_repo": "fotos/t4-2027-01-14-cocina-luz.jpg",
+    "urls": [
+      "https://raw.githubusercontent.com/ramonsimarrobernal-ui/luna.fotos/cd779835a57dbff36b7117b2d1e7451ef5bff230/fotos/t4-2027-01-14-cocina-luz.jpg"
+    ],
+    "alt": "Mujer de pelo castaño largo con camisa azul y vaqueros sonriendo con una taza en una cocina luminosa."
+  },
+  "texto": "Las mañanas con esta luz empiezan mejor ☀️\n\nCafé recién hecho y la cocina para mí sola.\n\n¿Cómo empiezas tus mañanas?",
+  "hashtags": [
+    "lunasimarro",
+    "buenosdias",
+    "cafe",
+    "cocina",
+    "luznatural"
+  ],
+  "etiqueta_ia": true,
+  "colaboracion_pagada": false,
+  "publicar_en": "2027-01-14T13:30:00+01:00",
+  "origen_web": {
+    "slug": "785f0595-a379-4113-b964-18210c66e9dd",
+    "doc": "t4-2027-01-14-cocina-luz"
+  },
+  "aprobacion": {
+    "por": "Ramón",
+    "en": "2026-12-26T21:15:50+01:00",
+    "referencia": "Ramón marcó la foto como ok en su web Fotos de Luna; fecha 2027-01-14 13:30 puesta al ordenar sus fotos aprobadas a petición suya (26-12 21:21: «ahora ya te he dicho las que me gustan, ordenalas para poder ir publicando»)",
+    "sha256": "af32ca98093349155e5ca0a270b6b61febf5018ee4ef524b27ed6c913853edec",
+    "texto_sha256": "115e082f882756d3ee4c9d82b4bbc768981fe05b8fa2a45ccf126d770f7ff2b7"
+  }
+}

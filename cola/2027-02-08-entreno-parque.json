@@ -1,0 +1,34 @@
+{
+  "id": "2027-02-08-entreno-parque",
+  "titulo": "Entreno en el parque",
+  "pieza": {
+    "tipo": "imagen",
+    "archivo_repo": "fotos/2027-02-08-entreno-parque.jpg",
+    "urls": [
+      "https://raw.githubusercontent.com/ramonsimarrobernal-ui/luna.fotos/cd779835a57dbff36b7117b2d1e7451ef5bff230/fotos/2027-02-08-entreno-parque.jpg"
+    ],
+    "alt": "Mujer de pelo castaño largo con ropa deportiva negra sentada en un banco del parque con gente corriendo detrás."
+  },
+  "texto": "Lunes, parque y a moverse 🏃‍♀️\n\nNo hace falta correr mucho, solo empezar.\n\n¿Ya has entrenado hoy?",
+  "hashtags": [
+    "lunasimarro",
+    "entreno",
+    "parque",
+    "vidasana",
+    "lunes"
+  ],
+  "etiqueta_ia": true,
+  "colaboracion_pagada": false,
+  "publicar_en": "2027-02-08T13:30:00+01:00",
+  "origen_web": {
+    "slug": "785f0595-a379-4113-b964-18210c66e9dd",
+    "doc": "2027-02-08-entreno-parque"
+  },
+  "aprobacion": {
+    "por": "Ramón",
+    "en": "2026-12-26T10:15:47+01:00",
+    "referencia": "Ramón marcó la foto como ok en su web Fotos de Luna; fecha 2027-02-08 13:30 puesta al ordenar sus fotos aprobadas a petición suya (26-12 21:21: «ahora ya te he dicho las que me gustan, ordenalas para poder ir publicando»)",
+    "sha256": "353572942d9ffa10aacdb85d38560965d4a1690a044187c3f50249bcedb435c4",
+    "texto_sha256": "42162ed6ef2f3f54ef1a0e593eb60339ed650345e678483dc712347ec196984f"
+  }
+}

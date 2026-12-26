@@ -1,0 +1,34 @@
+{
+  "id": "t4-2027-02-25-floristeria",
+  "titulo": "Floristería",
+  "pieza": {
+    "tipo": "imagen",
+    "archivo_repo": "fotos/t4-2027-02-25-floristeria.jpg",
+    "urls": [
+      "https://raw.githubusercontent.com/ramonsimarrobernal-ui/luna.fotos/cd779835a57dbff36b7117b2d1e7451ef5bff230/fotos/t4-2027-02-25-floristeria.jpg"
+    ],
+    "alt": "Mujer de pelo castaño largo con abrigo gris oliendo un ranúnculo blanco en una floristería llena de tulipanes."
+  },
+  "texto": "Parada obligatoria en la floristería 🌷\n\nRanúnculos, tulipanes y ganas de primavera.\n\n¿Cuál es tu flor favorita?",
+  "hashtags": [
+    "lunasimarro",
+    "flores",
+    "floristeria",
+    "tulipanes",
+    "primavera"
+  ],
+  "etiqueta_ia": true,
+  "colaboracion_pagada": false,
+  "publicar_en": "2027-01-28T13:30:00+01:00",
+  "origen_web": {
+    "slug": "785f0595-a379-4113-b964-18210c66e9dd",
+    "doc": "t4-2027-02-25-floristeria"
+  },
+  "aprobacion": {
+    "por": "Ramón",
+    "en": "2026-12-26T21:18:54+01:00",
+    "referencia": "Ramón marcó la foto como ok en su web Fotos de Luna; fecha 2027-01-28 13:30 puesta al ordenar sus fotos aprobadas a petición suya (26-12 21:21: «ahora ya te he dicho las que me gustan, ordenalas para poder ir publicando»)",
+    "sha256": "c385e54e9db417a89beccaa01516277589e94d84c7fd78fc692d84cd81788190",
+    "texto_sha256": "ad2f9fd6e19dcab3fd0b3b27854ed6b5bc587e40864c3358fb866c931ce37f06"
+  }
+}

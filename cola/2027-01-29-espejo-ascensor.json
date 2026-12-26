@@ -1,0 +1,34 @@
+{
+  "id": "2027-01-29-espejo-ascensor",
+  "titulo": "Espejo del ascensor",
+  "pieza": {
+    "tipo": "imagen",
+    "archivo_repo": "fotos/2027-01-29-espejo-ascensor.jpg",
+    "urls": [
+      "https://raw.githubusercontent.com/ramonsimarrobernal-ui/luna.fotos/cd779835a57dbff36b7117b2d1e7451ef5bff230/fotos/2027-01-29-espejo-ascensor.jpg"
+    ],
+    "alt": "Mujer de pelo castaño largo con vestido negro y abrigo gris haciéndose una foto en el espejo de un ascensor."
+  },
+  "texto": "Foto de ascensor obligatoria 🛗\n\nVestido negro y abrigo gris: la combinación que nunca falla.\n\n¿Tú también te haces la foto del ascensor?",
+  "hashtags": [
+    "lunasimarro",
+    "selfie",
+    "outfitdeldia",
+    "abrigogris",
+    "estilo"
+  ],
+  "etiqueta_ia": true,
+  "colaboracion_pagada": false,
+  "publicar_en": "2027-02-04T13:30:00+01:00",
+  "origen_web": {
+    "slug": "785f0595-a379-4113-b964-18210c66e9dd",
+    "doc": "2027-01-29-espejo-ascensor"
+  },
+  "aprobacion": {
+    "por": "Ramón",
+    "en": "2026-12-26T10:14:06+01:00",
+    "referencia": "Ramón marcó la foto como ok en su web Fotos de Luna; fecha 2027-02-04 13:30 puesta al ordenar sus fotos aprobadas a petición suya (26-12 21:21: «ahora ya te he dicho las que me gustan, ordenalas para poder ir publicando»)",
+    "sha256": "4ce6149f7014f07547f47302a0d94216e88fa3651ee15c6962af2bdf3b29e78c",
+    "texto_sha256": "f5ca05d87eeaf3e405bcd3b8a6c7b3ab5574b79c57f4e485d1b6a2950ffcbbf7"
+  }
+}

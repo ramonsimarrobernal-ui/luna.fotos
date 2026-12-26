@@ -1,0 +1,34 @@
+{
+  "id": "t4-2027-01-21-jardin-tropical-byn",
+  "titulo": "Jardín tropical (blanco y negro)",
+  "pieza": {
+    "tipo": "imagen",
+    "archivo_repo": "fotos/t4-2027-01-21-jardin-tropical-byn.jpg",
+    "urls": [
+      "https://raw.githubusercontent.com/ramonsimarrobernal-ui/luna.fotos/cd779835a57dbff36b7117b2d1e7451ef5bff230/fotos/t4-2027-01-21-jardin-tropical-byn.jpg"
+    ],
+    "alt": "Foto en blanco y negro de una mujer de pelo largo con top blanco y vaqueros en un invernadero lleno de hojas grandes."
+  },
+  "texto": "Un rincón de selva en pleno invierno 🌿\n\nHojas enormes, silencio y blanco y negro.\n\n¿Te gustan las plantas?",
+  "hashtags": [
+    "lunasimarro",
+    "blancoynegro",
+    "jardin",
+    "plantas",
+    "invernadero"
+  ],
+  "etiqueta_ia": true,
+  "colaboracion_pagada": false,
+  "publicar_en": "2027-02-09T13:30:00+01:00",
+  "origen_web": {
+    "slug": "785f0595-a379-4113-b964-18210c66e9dd",
+    "doc": "t4-2027-01-21-jardin-tropical-byn"
+  },
+  "aprobacion": {
+    "por": "Ramón",
+    "en": "2026-12-26T21:16:13+01:00",
+    "referencia": "Ramón marcó la foto como ok en su web Fotos de Luna; fecha 2027-02-09 13:30 puesta al ordenar sus fotos aprobadas a petición suya (26-12 21:21: «ahora ya te he dicho las que me gustan, ordenalas para poder ir publicando»)",
+    "sha256": "940b158c45eb64229c59aa120f0f8ecca483ebe46eb95c4baa8de496cbfc03ec",
+    "texto_sha256": "9bd4d94ec810a5fd85be142dc67902908baa56ddc01eecaf7694fda31c8b76e6"
+  }
+}

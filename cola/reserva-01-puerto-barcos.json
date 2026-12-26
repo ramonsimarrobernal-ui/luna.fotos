@@ -1,0 +1,34 @@
+{
+  "id": "reserva-01-puerto-barcos",
+  "titulo": "Reserva: puerto",
+  "pieza": {
+    "tipo": "imagen",
+    "archivo_repo": "fotos/reserva-01-puerto-barcos.jpg",
+    "urls": [
+      "https://raw.githubusercontent.com/ramonsimarrobernal-ui/luna.fotos/cd779835a57dbff36b7117b2d1e7451ef5bff230/fotos/reserva-01-puerto-barcos.jpg"
+    ],
+    "alt": "Mujer de pelo castaño largo con jersey de rayas marineras sentada en el puerto con barcos detrás."
+  },
+  "texto": "Rayas, puerto y olor a mar ⚓\n\nUn sábado así lo arregla todo.\n\n¿Eres de puerto o de playa?",
+  "hashtags": [
+    "lunasimarro",
+    "puerto",
+    "estilomarinero",
+    "mar",
+    "sabado"
+  ],
+  "etiqueta_ia": true,
+  "colaboracion_pagada": false,
+  "publicar_en": "2027-02-20T13:30:00+01:00",
+  "origen_web": {
+    "slug": "785f0595-a379-4113-b964-18210c66e9dd",
+    "doc": "reserva-01-puerto-barcos"
+  },
+  "aprobacion": {
+    "por": "Ramón",
+    "en": "2026-12-26T10:16:50+01:00",
+    "referencia": "Ramón marcó la foto como ok en su web Fotos de Luna; fecha 2027-02-20 13:30 puesta al ordenar sus fotos aprobadas a petición suya (26-12 21:21: «ahora ya te he dicho las que me gustan, ordenalas para poder ir publicando»)",
+    "sha256": "bf5a2379f53cbf50df5e5963a24f6879c2ecb30be72ba55693ee17147bda60d3",
+    "texto_sha256": "acac26b74bcc7d8990d617486b2b4a68c2d9a0b26acd2a2f6056ddc26463bfab"
+  }
+}

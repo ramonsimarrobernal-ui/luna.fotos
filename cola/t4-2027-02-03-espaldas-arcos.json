@@ -1,0 +1,34 @@
+{
+  "id": "t4-2027-02-03-espaldas-arcos",
+  "titulo": "De espaldas en los arcos",
+  "pieza": {
+    "tipo": "imagen",
+    "archivo_repo": "fotos/t4-2027-02-03-espaldas-arcos.jpg",
+    "urls": [
+      "https://raw.githubusercontent.com/ramonsimarrobernal-ui/luna.fotos/cd779835a57dbff36b7117b2d1e7451ef5bff230/fotos/t4-2027-02-03-espaldas-arcos.jpg"
+    ],
+    "alt": "Mujer de pelo castaño largo con abrigo camel bajo unos arcos de piedra mirando por encima del hombro."
+  },
+  "texto": "Bajo los arcos, sin prisa 🤎\n\nHay paseos que piden ir despacio.\n\n¿Tu calle favorita para pasear?",
+  "hashtags": [
+    "lunasimarro",
+    "abrigocamel",
+    "paseo",
+    "arquitectura",
+    "streetstyle"
+  ],
+  "etiqueta_ia": true,
+  "colaboracion_pagada": false,
+  "publicar_en": "2027-02-23T13:30:00+01:00",
+  "origen_web": {
+    "slug": "785f0595-a379-4113-b964-18210c66e9dd",
+    "doc": "t4-2027-02-03-espaldas-arcos"
+  },
+  "aprobacion": {
+    "por": "Ramón",
+    "en": "2026-12-26T21:17:10+01:00",
+    "referencia": "Ramón marcó la foto como ok en su web Fotos de Luna; fecha 2027-02-23 13:30 puesta al ordenar sus fotos aprobadas a petición suya (26-12 21:21: «ahora ya te he dicho las que me gustan, ordenalas para poder ir publicando»)",
+    "sha256": "9092a76397815d3fa409a38ae488c0db1989959a034693951ea0c30b364a41dd",
+    "texto_sha256": "9954937093f466aabfac95c8d437d94d9ee114b5ac159a663f9a0c9b24b57edd"
+  }
+}
