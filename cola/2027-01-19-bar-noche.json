@@ -1,0 +1,34 @@
+{
+  "id": "2027-01-19-bar-noche",
+  "titulo": "Bar de noche",
+  "pieza": {
+    "tipo": "imagen",
+    "archivo_repo": "fotos/2027-01-19-bar-noche.jpg",
+    "urls": [
+      "https://raw.githubusercontent.com/ramonsimarrobernal-ui/luna.fotos/1ae618ee72fafa925d7e5700462df699b5ee5f14/fotos/2027-01-19-bar-noche.jpg"
+    ],
+    "alt": "Mujer de pelo castaño largo con top negro, americana negra y pantalón rojo apoyada en la barra de un bar antiguo con botellas detrás."
+  },
+  "texto": "Rojo, negro y una barra de madera con historia 🍷\n\nHay bares que tienen algo que no se puede explicar. Este es uno de ellos.\n\n¿Cuál es ese bar al que siempre vuelves?",
+  "hashtags": [
+    "lunasimarro",
+    "outfitdenoche",
+    "rojoynegro",
+    "barclasico",
+    "estilo"
+  ],
+  "etiqueta_ia": true,
+  "colaboracion_pagada": false,
+  "publicar_en": "2027-01-19T13:30:00+01:00",
+  "origen_web": {
+    "slug": "785f0595-a379-4113-b964-18210c66e9dd",
+    "doc": "2027-01-19-bar-noche"
+  },
+  "aprobacion": {
+    "por": "Ramón",
+    "en": "2026-12-26T10:11:02+01:00",
+    "referencia": "Ramón marcó la foto como ok y fijó fecha 2027-01-19 13:30 en su web Fotos de Luna",
+    "sha256": "14799e972c492d754e60f8610ae9d7b1d9a1878387b1a300f9d2d8e2a30a0508",
+    "texto_sha256": "20c84cf94b3ce6f376af098554d1197e89ddc383ff52b827adb87b293caaf172"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "2027-02-05-coctel-flash",
+  "titulo": "Cóctel con flash",
+  "pieza": {
+    "tipo": "imagen",
+    "archivo_repo": "fotos/2027-02-05-coctel-flash.jpg",
+    "urls": [
+      "https://raw.githubusercontent.com/ramonsimarrobernal-ui/luna.fotos/1ae618ee72fafa925d7e5700462df699b5ee5f14/fotos/2027-02-05-coctel-flash.jpg"
+    ],
+    "alt": "Mujer de pelo castaño largo con top plateado satinado sentada en la barra de un bar con un cóctel, foto con flash y amigas detrás."
+  },
+  "texto": "Viernes, flash y un cóctel bien frío 🍸\n\nLa mejor parte de la semana siempre empieza en la barra.\n\n¿Qué pides tú para empezar la noche?",
+  "hashtags": [
+    "lunasimarro",
+    "viernesnoche",
+    "coctel",
+    "planconamigas",
+    "nochedeviernes"
+  ],
+  "etiqueta_ia": true,
+  "colaboracion_pagada": false,
+  "publicar_en": "2027-02-05T23:34:00+01:00",
+  "origen_web": {
+    "slug": "785f0595-a379-4113-b964-18210c66e9dd",
+    "doc": "2027-02-05-coctel-flash"
+  },
+  "aprobacion": {
+    "por": "Ramón",
+    "en": "2026-12-26T10:15:09+01:00",
+    "referencia": "Ramón marcó la foto como ok y fijó fecha 2027-02-05 23:34 en su web Fotos de Luna",
+    "sha256": "0d699ae955d0e929a3834b65b54f7377cb4b2354c3a5a76274c7f8a7c601c35a",
+    "texto_sha256": "e6310550b5469646f812ddb3384cf3c87da12647889103f19c10c1317eab1120"
+  }
+}
