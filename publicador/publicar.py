@@ -94,12 +94,21 @@ def esperar(contenedor, intentos=30, pausa=5):
 
 def publicar(ficha):
     if ficha["pieza"]["tipo"] == "reel":
-        p = {"media_type": "REELS", "video_url": ficha["pieza"]["urls"][0], "caption": texto_final(ficha),
-             "share_to_feed": "true", "is_ai_generated": "true"}
-        if ficha["pieza"].get("portada_ms") is not None:
-            p["thumb_offset"] = str(int(ficha["pieza"]["portada_ms"]))
-        cont = api("POST", f"{IG_ID}/media", p)["id"]
-        esperar(cont, intentos=90, pausa=10)
+        fallos = []
+        for url in ficha["pieza"]["urls"]:  # se prueba cada dirección del vídeo hasta que Instagram lo procese
+            p = {"media_type": "REELS", "video_url": url, "caption": texto_final(ficha),
+                 "share_to_feed": "true", "is_ai_generated": "true"}
+            if ficha["pieza"].get("portada_ms") is not None:
+                p["thumb_offset"] = str(int(ficha["pieza"]["portada_ms"]))
+            try:
+                cont = api("POST", f"{IG_ID}/media", p)["id"]
+                esperar(cont, intentos=60, pausa=10)
+                break
+            except Exception as exc:  # noqa: BLE001
+                fallos.append(f"{url}: {limpiar(str(exc))}")
+                print("No funcionó", fallos[-1])
+        else:
+            raise RuntimeError(" | ".join(fallos))
         media_id = api("POST", f"{IG_ID}/media_publish", {"creation_id": cont})["id"]
         enlace = api("GET", media_id, {"fields": "permalink"}).get("permalink", "")
         return {"media_id": media_id, "enlace": enlace, "publicado_en": ahora().isoformat(timespec="seconds"), "por": "GitHub Actions"}

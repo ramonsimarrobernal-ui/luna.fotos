@@ -1,0 +1,36 @@
+{
+  "id": "REEL-20261229-ahora-no-carino",
+  "titulo": "Reel «Ahora no, cariño»",
+  "pieza": {
+    "tipo": "reel",
+    "archivo_repo": "reels/2026-12-29-ahora-no-carino.mp4",
+    "portada_ms": 4000,
+    "urls": [
+      "https://raw.githubusercontent.com/ramonsimarrobernal-ui/luna.fotos/a2f22d2a40cbd012da4e764d37ad2b72e7855496/reels/2026-12-29-ahora-no-carino.mp4",
+      "https://cdn.jsdelivr.net/gh/ramonsimarrobernal-ui/luna.fotos@a2f22d2a40cbd012da4e764d37ad2b72e7855496/reels/2026-12-29-ahora-no-carino.mp4"
+    ]
+  },
+  "texto": "Él: «sales fatal en esta foto» 🙄\nYo: ✨\n¿Tú qué opinas? 👇",
+  "hashtags": [
+    "lunasimarro",
+    "nochevieja",
+    "lookdenochevieja",
+    "vestidorojo",
+    "glam",
+    "ahoranocariño",
+    "reelsespaña",
+    "tendencia",
+    "influencervirtual",
+    "aiinfluencer"
+  ],
+  "etiqueta_ia": true,
+  "colaboracion_pagada": false,
+  "publicar_en": "2026-12-29T20:00:00+01:00",
+  "aprobacion": {
+    "por": "Ramón",
+    "en": "2026-12-29T16:14:59+01:00",
+    "referencia": "Ramón, 29-12 16:14 en el hilo «Empezar los vídeos de Luna», tras recibir la ficha del reel (hora 20:00): «sube lo que necesitemos»",
+    "sha256": "d4e92e23b904105be464d7df3690b06ab14a7c73b0e61d8b3e016c98adbcc4c1",
+    "texto_sha256": "194cdbfb1ac81e2add00f06130b52a22c7a48a7966e350aaa6a5d8b923096ad6"
+  }
+}
