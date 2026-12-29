@@ -22,6 +22,7 @@ from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
 COLA, PUBLICADAS, ERRORES = RAIZ / "cola", RAIZ / "publicadas", RAIZ / "errores"
+COLA_REELS = RAIZ / "cola-reels"  # reels: cola aparte, se procesa con el modo "reels"
 AVISOS = RAIZ / "AVISOS.md"
 SEGUIDORES = RAIZ / "seguidores.csv"
 GRAPH = os.environ.get("META_GRAPH", "https://graph.facebook.com")
@@ -76,22 +77,32 @@ def comprobar(ficha):
         raise RuntimeError("la foto ha cambiado después de la aprobación")
     if ficha.get("etiqueta_ia") is not True:
         raise RuntimeError("falta la etiqueta de IA")
-    if ficha["pieza"].get("tipo") != "imagen" or not ficha["pieza"].get("urls"):
-        raise RuntimeError("este publicador solo publica fotos (tipo imagen con urls)")
+    if ficha["pieza"].get("tipo") not in ("imagen", "reel") or not ficha["pieza"].get("urls"):
+        raise RuntimeError("tipo de pieza no admitido (imagen o reel, con urls)")
 
 
-def esperar(contenedor):
-    for _ in range(30):
+def esperar(contenedor, intentos=30, pausa=5):
+    for _ in range(intentos):
         estado = api("GET", contenedor, {"fields": "status_code"}).get("status_code")
         if estado == "FINISHED":
             return
         if estado in ("ERROR", "EXPIRED"):
-            raise RuntimeError(f"Instagram no pudo procesar la foto ({estado})")
-        time.sleep(5)
+            raise RuntimeError(f"Instagram no pudo procesar la pieza ({estado})")
+        time.sleep(pausa)
     raise RuntimeError("Instagram tardó demasiado en procesar la foto")
 
 
 def publicar(ficha):
+    if ficha["pieza"]["tipo"] == "reel":
+        p = {"media_type": "REELS", "video_url": ficha["pieza"]["urls"][0], "caption": texto_final(ficha),
+             "share_to_feed": "true", "is_ai_generated": "true"}
+        if ficha["pieza"].get("portada_ms") is not None:
+            p["thumb_offset"] = str(int(ficha["pieza"]["portada_ms"]))
+        cont = api("POST", f"{IG_ID}/media", p)["id"]
+        esperar(cont, intentos=90, pausa=10)
+        media_id = api("POST", f"{IG_ID}/media_publish", {"creation_id": cont})["id"]
+        enlace = api("GET", media_id, {"fields": "permalink"}).get("permalink", "")
+        return {"media_id": media_id, "enlace": enlace, "publicado_en": ahora().isoformat(timespec="seconds"), "por": "GitHub Actions"}
     p = {"image_url": ficha["pieza"]["urls"][0], "caption": texto_final(ficha), "is_ai_generated": "true"}
     if ficha["pieza"].get("alt"):
         p["alt_text"] = ficha["pieza"]["alt"]
@@ -125,12 +136,12 @@ def anotar_seguidores(motivo):
     return perfil.get("followers_count")
 
 
-def ciclo():
+def ciclo(cola=COLA):
     if (RAIZ / "PAUSA").exists():
         print("En pausa (existe el archivo PAUSA).")
         return
     t = ahora()
-    for ruta in sorted(COLA.glob("*.json")):
+    for ruta in sorted(cola.glob("*.json")):
         ficha = json.loads(ruta.read_text(encoding="utf-8"))
         cuando = dt.datetime.fromisoformat(ficha["publicar_en"])
         if cuando > t:
@@ -165,8 +176,8 @@ def prueba_lectura():
 
 if __name__ == "__main__":
     if not TOKEN:
-        if not any(COLA.glob("*.json")):
+        if not any(COLA.glob("*.json")) and not any(COLA_REELS.glob("*.json")):
             print("Sin token y sin fichas en cola: nada que hacer.")
             sys.exit(0)
         sys.exit("Falta el secreto META_TOKEN en el repositorio.")
-    {"ciclo": ciclo, "prueba-lectura": prueba_lectura}[sys.argv[1] if len(sys.argv) > 1 else "ciclo"]()
+    {"ciclo": ciclo, "reels": lambda: ciclo(COLA_REELS), "prueba-lectura": prueba_lectura}[sys.argv[1] if len(sys.argv) > 1 else "ciclo"]()
