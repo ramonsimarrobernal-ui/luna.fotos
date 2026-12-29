@@ -1,0 +1,36 @@
+{
+  "id": "REEL-20261229-ahora-no-carino-reflex",
+  "titulo": "Reel «Ahora no, cariño» (réflex)",
+  "pieza": {
+    "tipo": "reel",
+    "archivo_repo": "reels/2026-12-29-ahora-no-carino-reflex.mp4",
+    "portada_ms": 4000,
+    "urls": [
+      "https://raw.githubusercontent.com/ramonsimarrobernal-ui/luna.fotos/3b6c89ec027614c4cd97a4e64971385b216fe07a/reels/2026-12-29-ahora-no-carino-reflex.mp4",
+      "https://cdn.jsdelivr.net/gh/ramonsimarrobernal-ui/luna.fotos@3b6c89ec027614c4cd97a4e64971385b216fe07a/reels/2026-12-29-ahora-no-carino-reflex.mp4"
+    ]
+  },
+  "texto": "Él: «sales fatal en esta foto» 🙄\nYo: ✨\n¿Tú qué opinas? 👇",
+  "hashtags": [
+    "lunasimarro",
+    "nochevieja",
+    "lookdenochevieja",
+    "vestidorojo",
+    "glam",
+    "ahoranocariño",
+    "reelsespaña",
+    "tendencia",
+    "influencervirtual",
+    "aiinfluencer"
+  ],
+  "etiqueta_ia": true,
+  "colaboracion_pagada": false,
+  "publicar_en": "2026-12-29T20:20:00+01:00",
+  "aprobacion": {
+    "por": "Ramón",
+    "en": "2026-12-29T20:19:50+01:00",
+    "referencia": "Ramón, 29-12 20:19 en el hilo «Empezar los vídeos de Luna», sobre la versión réflex: «subela ya»",
+    "sha256": "e5d9f6ce2156a999defdd2bcfcaa1d0bbf59d334970ad2000ec807fc4951afa3",
+    "texto_sha256": "194cdbfb1ac81e2add00f06130b52a22c7a48a7966e350aaa6a5d8b923096ad6"
+  }
+}
