@@ -1,0 +1,34 @@
+{
+  "id": "2027-02-13-espejo-dormitorio",
+  "titulo": "Espejo del dormitorio",
+  "pieza": {
+    "tipo": "imagen",
+    "archivo_repo": "fotos/2027-02-13-espejo-dormitorio.jpg",
+    "urls": [
+      "https://raw.githubusercontent.com/ramonsimarrobernal-ui/luna.fotos/cd779835a57dbff36b7117b2d1e7451ef5bff230/fotos/2027-02-13-espejo-dormitorio.jpg"
+    ],
+    "alt": "Mujer de pelo castaño largo con vestido rojo ajustado haciéndose una foto en el espejo del dormitorio."
+  },
+  "texto": "Probando el vestido de mañana ❤️\n\nRojo, porque si no es ahora, ¿cuándo?\n\n¿Aprobado?",
+  "hashtags": [
+    "lunasimarro",
+    "vestidorojo",
+    "outfit",
+    "sanvalentin",
+    "selfie"
+  ],
+  "etiqueta_ia": true,
+  "colaboracion_pagada": false,
+  "publicar_en": "2027-02-13T13:30:00+01:00",
+  "origen_web": {
+    "slug": "785f0595-a379-4113-b964-18210c66e9dd",
+    "doc": "2027-02-13-espejo-dormitorio"
+  },
+  "aprobacion": {
+    "por": "Ramón",
+    "en": "2026-12-26T10:16:36+01:00",
+    "referencia": "Ramón marcó la foto como ok en su web Fotos de Luna; fecha 2027-02-13 13:30 puesta al ordenar sus fotos aprobadas a petición suya (26-12 21:21: «ahora ya te he dicho las que me gustan, ordenalas para poder ir publicando»)",
+    "sha256": "affcf5fb147df8db8781240b5694468f5fdfc6bb60c86e3b867941d9f8fc0f92",
+    "texto_sha256": "e5cba56888879988c1f3c74d738976f7a4f7e439714e12275076399b42f0d7d7"
+  }
+}

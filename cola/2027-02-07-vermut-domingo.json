@@ -1,0 +1,34 @@
+{
+  "id": "2027-02-07-vermut-domingo",
+  "titulo": "Vermut de domingo",
+  "pieza": {
+    "tipo": "imagen",
+    "archivo_repo": "fotos/2027-02-07-vermut-domingo.jpg",
+    "urls": [
+      "https://raw.githubusercontent.com/ramonsimarrobernal-ui/luna.fotos/cd779835a57dbff36b7117b2d1e7451ef5bff230/fotos/2027-02-07-vermut-domingo.jpg"
+    ],
+    "alt": "Mujer de pelo castaño largo con chaleco azul marino sobre camisa blanca en una terraza a la hora del vermut."
+  },
+  "texto": "Domingo de vermut 🍸\n\nTerraza, aceitunas y nadie mirando el reloj.\n\n¿Vermut o caña?",
+  "hashtags": [
+    "lunasimarro",
+    "vermut",
+    "domingo",
+    "terraza",
+    "planconamigos"
+  ],
+  "etiqueta_ia": true,
+  "colaboracion_pagada": false,
+  "publicar_en": "2027-02-07T13:30:00+01:00",
+  "origen_web": {
+    "slug": "785f0595-a379-4113-b964-18210c66e9dd",
+    "doc": "2027-02-07-vermut-domingo"
+  },
+  "aprobacion": {
+    "por": "Ramón",
+    "en": "2026-12-26T10:15:38+01:00",
+    "referencia": "Ramón marcó la foto como ok en su web Fotos de Luna; fecha 2027-02-07 13:30 puesta al ordenar sus fotos aprobadas a petición suya (26-12 21:21: «ahora ya te he dicho las que me gustan, ordenalas para poder ir publicando»)",
+    "sha256": "88c003b00f62fa211c177187ed115a4ae3563efc034f0f05daf4eac6aaba66f3",
+    "texto_sha256": "2645059f701b83da34f974d834ab32115ff8004c126b2f2998a4a0bd5e6265cd"
+  }
+}

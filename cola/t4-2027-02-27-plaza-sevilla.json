@@ -1,0 +1,34 @@
+{
+  "id": "t4-2027-02-27-plaza-sevilla",
+  "titulo": "Plaza de España, Sevilla",
+  "pieza": {
+    "tipo": "imagen",
+    "archivo_repo": "fotos/t4-2027-02-27-plaza-sevilla.jpg",
+    "urls": [
+      "https://raw.githubusercontent.com/ramonsimarrobernal-ui/luna.fotos/7d04b1c13b0f8449f58e960d4f4574e04a49d972/fotos/t4-2027-02-27-plaza-sevilla.jpg"
+    ],
+    "alt": "Mujer de pelo castaño largo con chaqueta azul marino y camisa blanca apoyada en la barandilla de azulejos de la Plaza de España de Sevilla."
+  },
+  "texto": "Sevilla tiene un color especial 💙\n\nAzulejos, puentes y la luz del atardecer en la Plaza de España.\n\n¿Has estado alguna vez?",
+  "hashtags": [
+    "lunasimarro",
+    "sevilla",
+    "plazadeespana",
+    "viaje",
+    "andalucia"
+  ],
+  "etiqueta_ia": true,
+  "colaboracion_pagada": false,
+  "publicar_en": "2027-03-01T13:30:00+01:00",
+  "origen_web": {
+    "slug": "785f0595-a379-4113-b964-18210c66e9dd",
+    "doc": "t4-2027-02-27-plaza-sevilla"
+  },
+  "aprobacion": {
+    "por": "Ramón",
+    "en": "2026-12-26T22:16:06+01:00",
+    "referencia": "Ramón marcó la foto como ok en su web Fotos de Luna y pidió programar las aprobadas a partir del 01-03 (26-12 22:16)",
+    "sha256": "7cdcc4e9cb6023e08ef17fdb501e3f60169228edd2123e9dfa3856c41a95a457",
+    "texto_sha256": "6f14126e9352321b14d1cfdbf8cec5e7349094dfa023e5eb2b6604cf7efee03a"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "t4-2027-02-26-bar-taburete",
+  "titulo": "Bar en el taburete",
+  "pieza": {
+    "tipo": "imagen",
+    "archivo_repo": "fotos/t4-2027-02-26-bar-taburete.jpg",
+    "urls": [
+      "https://raw.githubusercontent.com/ramonsimarrobernal-ui/luna.fotos/cd779835a57dbff36b7117b2d1e7451ef5bff230/fotos/t4-2027-02-26-bar-taburete.jpg"
+    ],
+    "alt": "Mujer de pelo castaño largo con americana de terciopelo verde brindando con un vaso en la barra de mármol de un bar clásico."
+  },
+  "texto": "Terciopelo verde y barra de mármol 🥃\n\nLos bares clásicos nunca pasan de moda.\n\n¿Qué pides tú en la barra?",
+  "hashtags": [
+    "lunasimarro",
+    "barclasico",
+    "terciopelo",
+    "viernesnoche",
+    "estilo"
+  ],
+  "etiqueta_ia": true,
+  "colaboracion_pagada": false,
+  "publicar_en": "2027-02-19T20:30:00+01:00",
+  "origen_web": {
+    "slug": "785f0595-a379-4113-b964-18210c66e9dd",
+    "doc": "t4-2027-02-26-bar-taburete"
+  },
+  "aprobacion": {
+    "por": "Ramón",
+    "en": "2026-12-26T21:18:59+01:00",
+    "referencia": "Ramón marcó la foto como ok en su web Fotos de Luna; fecha 2027-02-19 20:30 puesta al ordenar sus fotos aprobadas a petición suya (26-12 21:21: «ahora ya te he dicho las que me gustan, ordenalas para poder ir publicando»)",
+    "sha256": "0232beee214b729b5bf103946cc7c55f15af9ecd4884ba7a7fd5b27b5c10f2bc",
+    "texto_sha256": "ecc6d255802723f63f151dd102adae9bddd666dbc91f12cb2986033be983341e"
+  }
+}

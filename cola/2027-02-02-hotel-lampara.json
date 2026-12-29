@@ -1,0 +1,34 @@
+{
+  "id": "2027-02-02-hotel-lampara",
+  "titulo": "Hotel con lámpara",
+  "pieza": {
+    "tipo": "imagen",
+    "archivo_repo": "fotos/2027-02-02-hotel-lampara.jpg",
+    "urls": [
+      "https://raw.githubusercontent.com/ramonsimarrobernal-ui/luna.fotos/cd779835a57dbff36b7117b2d1e7451ef5bff230/fotos/2027-02-02-hotel-lampara.jpg"
+    ],
+    "alt": "Mujer de pelo castaño largo con vestido lencero marrón sentada en un sillón de un hotel con una lámpara cálida detrás."
+  },
+  "texto": "Hay hoteles que te hacen sentir en casa 🕯️\n\nLuz cálida, un sillón de cuero y nada que hacer.\n\n¿Tu escapada ideal?",
+  "hashtags": [
+    "lunasimarro",
+    "hotel",
+    "escapada",
+    "luzcalida",
+    "estilo"
+  ],
+  "etiqueta_ia": true,
+  "colaboracion_pagada": false,
+  "publicar_en": "2027-02-18T20:30:00+01:00",
+  "origen_web": {
+    "slug": "785f0595-a379-4113-b964-18210c66e9dd",
+    "doc": "2027-02-02-hotel-lampara"
+  },
+  "aprobacion": {
+    "por": "Ramón",
+    "en": "2026-12-26T10:14:37+01:00",
+    "referencia": "Ramón marcó la foto como ok en su web Fotos de Luna; fecha 2027-02-18 20:30 puesta al ordenar sus fotos aprobadas a petición suya (26-12 21:21: «ahora ya te he dicho las que me gustan, ordenalas para poder ir publicando»)",
+    "sha256": "d5e450e48a484aa9d682362e939e2f5b7a058e5859157820bfe2c0ae950a73cd",
+    "texto_sha256": "95b1a77f41afd21e3e33811207e6dafeecb999eea006cc7f99dfa17375a6b2f1"
+  }
+}

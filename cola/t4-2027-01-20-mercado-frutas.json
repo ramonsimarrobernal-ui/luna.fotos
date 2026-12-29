@@ -1,0 +1,34 @@
+{
+  "id": "t4-2027-01-20-mercado-frutas",
+  "titulo": "Mercado de frutas",
+  "pieza": {
+    "tipo": "imagen",
+    "archivo_repo": "fotos/t4-2027-01-20-mercado-frutas.jpg",
+    "urls": [
+      "https://raw.githubusercontent.com/ramonsimarrobernal-ui/luna.fotos/cd779835a57dbff36b7117b2d1e7451ef5bff230/fotos/t4-2027-01-20-mercado-frutas.jpg"
+    ],
+    "alt": "Mujer de pelo castaño largo con abrigo camel y cesta de mimbre en un puesto de naranjas y alcachofas del mercado."
+  },
+  "texto": "Mañana de mercado 🍊\n\nNaranjas, alcachofas y el frutero de siempre.\n\n¿Mercado o súper?",
+  "hashtags": [
+    "lunasimarro",
+    "mercado",
+    "productodetemporada",
+    "naranjas",
+    "cocinaencasa"
+  ],
+  "etiqueta_ia": true,
+  "colaboracion_pagada": false,
+  "publicar_en": "2027-01-20T13:30:00+01:00",
+  "origen_web": {
+    "slug": "785f0595-a379-4113-b964-18210c66e9dd",
+    "doc": "t4-2027-01-20-mercado-frutas"
+  },
+  "aprobacion": {
+    "por": "Ramón",
+    "en": "2026-12-26T21:16:05+01:00",
+    "referencia": "Ramón marcó la foto como ok en su web Fotos de Luna; fecha 2027-01-20 13:30 puesta al ordenar sus fotos aprobadas a petición suya (26-12 21:21: «ahora ya te he dicho las que me gustan, ordenalas para poder ir publicando»)",
+    "sha256": "b32869fc99015a35a11f0e698b30271d1a8c06ad56de11919d4e580360648bc8",
+    "texto_sha256": "39b8a8c0f51d37b62fad4163014d7b38dce75a7e6c260170699d3196f03727b2"
+  }
+}

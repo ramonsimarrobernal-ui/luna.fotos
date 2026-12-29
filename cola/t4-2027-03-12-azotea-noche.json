@@ -1,0 +1,34 @@
+{
+  "id": "t4-2027-03-12-azotea-noche",
+  "titulo": "Azotea de noche",
+  "pieza": {
+    "tipo": "imagen",
+    "archivo_repo": "fotos/t4-2027-03-12-azotea-noche.jpg",
+    "urls": [
+      "https://raw.githubusercontent.com/ramonsimarrobernal-ui/luna.fotos/cd779835a57dbff36b7117b2d1e7451ef5bff230/fotos/t4-2027-03-12-azotea-noche.jpg"
+    ],
+    "alt": "Mujer de pelo castaño largo con abrigo crema y ropa negra apoyada en la barandilla de una azotea con rascacielos iluminados."
+  },
+  "texto": "La ciudad desde arriba ✨\n\nAzotea, abrigo crema y luces por todas partes.\n\n¿Ciudad o pueblo?",
+  "hashtags": [
+    "lunasimarro",
+    "azotea",
+    "ciudaddenoche",
+    "skyline",
+    "sabadonoche"
+  ],
+  "etiqueta_ia": true,
+  "colaboracion_pagada": false,
+  "publicar_en": "2027-02-27T20:30:00+01:00",
+  "origen_web": {
+    "slug": "785f0595-a379-4113-b964-18210c66e9dd",
+    "doc": "t4-2027-03-12-azotea-noche"
+  },
+  "aprobacion": {
+    "por": "Ramón",
+    "en": "2026-12-26T21:20:14+01:00",
+    "referencia": "Ramón marcó la foto como ok en su web Fotos de Luna; fecha 2027-02-27 20:30 puesta al ordenar sus fotos aprobadas a petición suya (26-12 21:21: «ahora ya te he dicho las que me gustan, ordenalas para poder ir publicando»)",
+    "sha256": "53d4327f0d4051f7746b265a81fbb13696883cb3d815c142e4aed53f5b72563e",
+    "texto_sha256": "58ed6d8a8db4a5b4920582c0c90c3e01efcbb97b87fd208739178663686d8adf"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "2027-01-31-domingo-cama",
+  "titulo": "Domingo en la cama",
+  "pieza": {
+    "tipo": "imagen",
+    "archivo_repo": "fotos/2027-01-31-domingo-cama.jpg",
+    "urls": [
+      "https://raw.githubusercontent.com/ramonsimarrobernal-ui/luna.fotos/cd779835a57dbff36b7117b2d1e7451ef5bff230/fotos/2027-01-31-domingo-cama.jpg"
+    ],
+    "alt": "Mujer de pelo castaño largo con camisa blanca sentada en la cama con una taza de café entre las manos."
+  },
+  "texto": "Domingo sin despertador 🤍\n\nCafé en la cama y el día por delante sin ningún plan.\n\n¿Qué es lo primero que haces un domingo?",
+  "hashtags": [
+    "lunasimarro",
+    "domingo",
+    "cafeenlacama",
+    "calma",
+    "sinprisa"
+  ],
+  "etiqueta_ia": true,
+  "colaboracion_pagada": false,
+  "publicar_en": "2027-01-31T13:30:00+01:00",
+  "origen_web": {
+    "slug": "785f0595-a379-4113-b964-18210c66e9dd",
+    "doc": "2027-01-31-domingo-cama"
+  },
+  "aprobacion": {
+    "por": "Ramón",
+    "en": "2026-12-26T10:14:18+01:00",
+    "referencia": "Ramón marcó la foto como ok en su web Fotos de Luna; fecha 2027-01-31 13:30 puesta al ordenar sus fotos aprobadas a petición suya (26-12 21:21: «ahora ya te he dicho las que me gustan, ordenalas para poder ir publicando»)",
+    "sha256": "cdccf20343cca68ea60ddea0efbc421a5795d1f932fbfc1222d3581fab2df975",
+    "texto_sha256": "017d794ddeecad585ea8df1f83927510da006f52249b0c07b648bf6d483a4ac6"
+  }
+}

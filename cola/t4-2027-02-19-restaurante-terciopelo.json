@@ -1,0 +1,34 @@
+{
+  "id": "t4-2027-02-19-restaurante-terciopelo",
+  "titulo": "Restaurante de terciopelo",
+  "pieza": {
+    "tipo": "imagen",
+    "archivo_repo": "fotos/t4-2027-02-19-restaurante-terciopelo.jpg",
+    "urls": [
+      "https://raw.githubusercontent.com/ramonsimarrobernal-ui/luna.fotos/cd779835a57dbff36b7117b2d1e7451ef5bff230/fotos/t4-2027-02-19-restaurante-terciopelo.jpg"
+    ],
+    "alt": "Mujer de pelo castaño largo con top negro de hombros al aire en un restaurante con sillones de terciopelo rojo."
+  },
+  "texto": "Terciopelo rojo y una mesa reservada 🍷\n\nHay restaurantes que son un plan en sí mismos.\n\n¿Tu restaurante favorito?",
+  "hashtags": [
+    "lunasimarro",
+    "restaurante",
+    "cena",
+    "terciopelo",
+    "nochedejueves"
+  ],
+  "etiqueta_ia": true,
+  "colaboracion_pagada": false,
+  "publicar_en": "2027-02-11T20:30:00+01:00",
+  "origen_web": {
+    "slug": "785f0595-a379-4113-b964-18210c66e9dd",
+    "doc": "t4-2027-02-19-restaurante-terciopelo"
+  },
+  "aprobacion": {
+    "por": "Ramón",
+    "en": "2026-12-26T21:17:56+01:00",
+    "referencia": "Ramón marcó la foto como ok en su web Fotos de Luna; fecha 2027-02-11 20:30 puesta al ordenar sus fotos aprobadas a petición suya (26-12 21:21: «ahora ya te he dicho las que me gustan, ordenalas para poder ir publicando»)",
+    "sha256": "94c1b259f375b1bd26226e75a30393322e10d05463ad6acfd4245b022d88c9c2",
+    "texto_sha256": "ccd979989a182b1e4b71614b8753552f0d678c0a80a1cb50f34faf53f437d039"
+  }
+}

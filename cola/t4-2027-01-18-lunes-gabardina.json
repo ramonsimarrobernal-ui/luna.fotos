@@ -1,0 +1,34 @@
+{
+  "id": "t4-2027-01-18-lunes-gabardina",
+  "titulo": "Lunes con gabardina",
+  "pieza": {
+    "tipo": "imagen",
+    "archivo_repo": "fotos/t4-2027-01-18-lunes-gabardina.jpg",
+    "urls": [
+      "https://raw.githubusercontent.com/ramonsimarrobernal-ui/luna.fotos/cd779835a57dbff36b7117b2d1e7451ef5bff230/fotos/t4-2027-01-18-lunes-gabardina.jpg"
+    ],
+    "alt": "Mujer de pelo castaño largo con abrigo largo negro caminando por una calle empedrada frente a un edificio de piedra."
+  },
+  "texto": "Lunes con paso firme 🖤\n\nAbrigo largo, botas y a por la semana.\n\n¿Qué tal empiezas tú el lunes?",
+  "hashtags": [
+    "lunasimarro",
+    "lunes",
+    "abrigolargo",
+    "streetstyle",
+    "ciudad"
+  ],
+  "etiqueta_ia": true,
+  "colaboracion_pagada": false,
+  "publicar_en": "2027-01-25T13:30:00+01:00",
+  "origen_web": {
+    "slug": "785f0595-a379-4113-b964-18210c66e9dd",
+    "doc": "t4-2027-01-18-lunes-gabardina"
+  },
+  "aprobacion": {
+    "por": "Ramón",
+    "en": "2026-12-26T21:16:00+01:00",
+    "referencia": "Ramón marcó la foto como ok en su web Fotos de Luna; fecha 2027-01-25 13:30 puesta al ordenar sus fotos aprobadas a petición suya (26-12 21:21: «ahora ya te he dicho las que me gustan, ordenalas para poder ir publicando»)",
+    "sha256": "fdf4d4ac2f2a1af2938f3d3295d0e24b5687315b412d52d84c606f8d76a6b27d",
+    "texto_sha256": "24c8c6585923e05088fb99de30fb3d996057d9af2276fd169a440db0a6fe98d4"
+  }
+}

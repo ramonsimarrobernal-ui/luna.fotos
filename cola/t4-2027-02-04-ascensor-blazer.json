@@ -1,0 +1,34 @@
+{
+  "id": "t4-2027-02-04-ascensor-blazer",
+  "titulo": "Ascensor con blazer",
+  "pieza": {
+    "tipo": "imagen",
+    "archivo_repo": "fotos/t4-2027-02-04-ascensor-blazer.jpg",
+    "urls": [
+      "https://raw.githubusercontent.com/ramonsimarrobernal-ui/luna.fotos/cd779835a57dbff36b7117b2d1e7451ef5bff230/fotos/t4-2027-02-04-ascensor-blazer.jpg"
+    ],
+    "alt": "Mujer de pelo castaño largo con americana de ante marrón y jersey negro de cuello alto junto a una pared metálica."
+  },
+  "texto": "Ante, cuello alto y cero dudas 🤎\n\nEl marrón es el nuevo negro.\n\n¿Te atreves con el ante?",
+  "hashtags": [
+    "lunasimarro",
+    "ante",
+    "outfit",
+    "marron",
+    "estilo"
+  ],
+  "etiqueta_ia": true,
+  "colaboracion_pagada": false,
+  "publicar_en": "2027-01-27T13:30:00+01:00",
+  "origen_web": {
+    "slug": "785f0595-a379-4113-b964-18210c66e9dd",
+    "doc": "t4-2027-02-04-ascensor-blazer"
+  },
+  "aprobacion": {
+    "por": "Ramón",
+    "en": "2026-12-26T21:17:14+01:00",
+    "referencia": "Ramón marcó la foto como ok en su web Fotos de Luna; fecha 2027-01-27 13:30 puesta al ordenar sus fotos aprobadas a petición suya (26-12 21:21: «ahora ya te he dicho las que me gustan, ordenalas para poder ir publicando»)",
+    "sha256": "be701c70c263728ecb39c5cd5bf79b0b75214d46d7ac55d68cd4e15b9fa862db",
+    "texto_sha256": "071c528e9bf96aa704d8c3511b96f36ce2edc400f73fa46abd3ae05637bc7b4e"
+  }
+}

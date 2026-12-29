@@ -1,0 +1,34 @@
+{
+  "id": "2027-01-26-abrigo-calle-noche",
+  "titulo": "Abrigo de noche en la calle",
+  "pieza": {
+    "tipo": "imagen",
+    "archivo_repo": "fotos/2027-01-26-abrigo-calle-noche.jpg",
+    "urls": [
+      "https://raw.githubusercontent.com/ramonsimarrobernal-ui/luna.fotos/cd779835a57dbff36b7117b2d1e7451ef5bff230/fotos/2027-01-26-abrigo-calle-noche.jpg"
+    ],
+    "alt": "Mujer de pelo castaño largo con abrigo negro y jersey granate en una calle de noche con gente detrás."
+  },
+  "texto": "La ciudad de noche tiene otro ritmo ✨\n\nAbrigo negro, un toque de granate y a caminar sin rumbo.\n\n¿Eres más de día o de noche?",
+  "hashtags": [
+    "lunasimarro",
+    "ciudaddenoche",
+    "abrigonegro",
+    "outfit",
+    "invierno"
+  ],
+  "etiqueta_ia": true,
+  "colaboracion_pagada": false,
+  "publicar_en": "2027-02-12T20:30:00+01:00",
+  "origen_web": {
+    "slug": "785f0595-a379-4113-b964-18210c66e9dd",
+    "doc": "2027-01-26-abrigo-calle-noche"
+  },
+  "aprobacion": {
+    "por": "Ramón",
+    "en": "2026-12-26T10:13:04+01:00",
+    "referencia": "Ramón marcó la foto como ok en su web Fotos de Luna; fecha 2027-02-12 20:30 puesta al ordenar sus fotos aprobadas a petición suya (26-12 21:21: «ahora ya te he dicho las que me gustan, ordenalas para poder ir publicando»)",
+    "sha256": "79305c083401fbff7b3a336bde03100d5f6febacaa808c57ac481ebe5d25847a",
+    "texto_sha256": "767dd51a6bdd615aeae2f8a3455ba130e461dffc18331996f46438182ef3cc8d"
+  }
+}

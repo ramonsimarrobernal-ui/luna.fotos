@@ -1,0 +1,34 @@
+{
+  "id": "reserva-05-restaurante-flash",
+  "titulo": "Reserva: restaurante con flash",
+  "pieza": {
+    "tipo": "imagen",
+    "archivo_repo": "fotos/reserva-05-restaurante-flash.jpg",
+    "urls": [
+      "https://raw.githubusercontent.com/ramonsimarrobernal-ui/luna.fotos/cd779835a57dbff36b7117b2d1e7451ef5bff230/fotos/reserva-05-restaurante-flash.jpg"
+    ],
+    "alt": "Mujer de pelo castaño largo con americana negra y blusa de satén en un restaurante con la mano en la barbilla."
+  },
+  "texto": "Cena con flash y sobremesa larga ✨\n\nLas mejores conversaciones empiezan después del postre.\n\n¿Con quién cenarías esta noche?",
+  "hashtags": [
+    "lunasimarro",
+    "cena",
+    "restaurante",
+    "flash",
+    "nochedeviernes"
+  ],
+  "etiqueta_ia": true,
+  "colaboracion_pagada": false,
+  "publicar_en": "2027-02-26T20:30:00+01:00",
+  "origen_web": {
+    "slug": "785f0595-a379-4113-b964-18210c66e9dd",
+    "doc": "reserva-05-restaurante-flash"
+  },
+  "aprobacion": {
+    "por": "Ramón",
+    "en": "2026-12-26T10:17:48+01:00",
+    "referencia": "Ramón marcó la foto como ok en su web Fotos de Luna; fecha 2027-02-26 20:30 puesta al ordenar sus fotos aprobadas a petición suya (26-12 21:21: «ahora ya te he dicho las que me gustan, ordenalas para poder ir publicando»)",
+    "sha256": "e84db18646589a4756ed4f3653604701f2e8589b03444f656fd719bc068522ae",
+    "texto_sha256": "a7ddfe0b632348be354c9f15d9f0b79643670738efc2f8cb98754535de1e327e"
+  }
+}

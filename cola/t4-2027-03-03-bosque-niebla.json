@@ -1,0 +1,34 @@
+{
+  "id": "t4-2027-03-03-bosque-niebla",
+  "titulo": "Bosque con niebla",
+  "pieza": {
+    "tipo": "imagen",
+    "archivo_repo": "fotos/t4-2027-03-03-bosque-niebla.jpg",
+    "urls": [
+      "https://raw.githubusercontent.com/ramonsimarrobernal-ui/luna.fotos/7d04b1c13b0f8449f58e960d4f4574e04a49d972/fotos/t4-2027-03-03-bosque-niebla.jpg"
+    ],
+    "alt": "Mujer de pelo castaño largo con parka verde en un bosque de pinos con niebla y rayos de sol entre los árboles."
+  },
+  "texto": "Niebla, pinos y rayos de sol 🌲\n\nHay mañanas que parecen de cuento.\n\n¿Bosque o playa?",
+  "hashtags": [
+    "lunasimarro",
+    "bosque",
+    "niebla",
+    "naturaleza",
+    "paseo"
+  ],
+  "etiqueta_ia": true,
+  "colaboracion_pagada": false,
+  "publicar_en": "2027-03-03T13:30:00+01:00",
+  "origen_web": {
+    "slug": "785f0595-a379-4113-b964-18210c66e9dd",
+    "doc": "t4-2027-03-03-bosque-niebla"
+  },
+  "aprobacion": {
+    "por": "Ramón",
+    "en": "2026-12-26T22:16:06+01:00",
+    "referencia": "Ramón marcó la foto como ok en su web Fotos de Luna y pidió programar las aprobadas a partir del 01-03 (26-12 22:16)",
+    "sha256": "97621b6a7d7e52d0bcaa72cca1a402edab1e9cda3d4f7a81f3d3ad9cd55e78a6",
+    "texto_sha256": "8a2cd2a0cd386915734700919526541848b82cea7391f490ae31d27e3be00b8e"
+  }
+}
