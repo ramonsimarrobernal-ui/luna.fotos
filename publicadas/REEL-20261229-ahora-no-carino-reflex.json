@@ -32,5 +32,14 @@
     "referencia": "Ramón, 29-12 20:19 en el hilo «Empezar los vídeos de Luna», sobre la versión réflex: «subela ya»",
     "sha256": "e5d9f6ce2156a999defdd2bcfcaa1d0bbf59d334970ad2000ec807fc4951afa3",
     "texto_sha256": "194cdbfb1ac81e2add00f06130b52a22c7a48a7966e350aaa6a5d8b923096ad6"
+  },
+  "resultado": {
+    "instagram": {
+      "media_id": "18229373209350435",
+      "enlace": "https://www.instagram.com/reel/Dhi0NYYBoJD/",
+      "publicado_en": "2026-12-29T20:21:36+01:00",
+      "por": "GitHub Actions"
+    },
+    "seguidores": 53
   }
 }
