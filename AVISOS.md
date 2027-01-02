@@ -13,3 +13,4 @@
 - 2026-12-30 13:37 · 2026-12-30-preparando-nochevieja-a publicado en instagram: https://www.instagram.com/p/Dhkq2meDhFR/ · seguidores: 52
 - 2026-12-31 20:37 · 2026-12-31-nochevieja-fiesta-b publicado en instagram: https://www.instagram.com/p/Dhn_twhCe3H/ · seguidores: 52
 - 2027-01-01 13:37 · 2027-01-01-ropa-calle-terraza-a publicado en instagram: https://www.instagram.com/p/Dhp0cBijfTA/ · seguidores: 52
+- 2027-01-02 13:37 · 2027-01-02-propositos-cafeteria-a publicado en instagram: https://www.instagram.com/p/DhsZPDwmnqk/ · seguidores: 52
